@@ -1,0 +1,775 @@
+﻿2025-12-08T13:49:26.1750643Z ##[group]Run actions/checkout@v3
+2025-12-08T13:49:26.1753257Z with:
+2025-12-08T13:49:26.1753679Z   lfs: true
+2025-12-08T13:49:26.1754090Z   repository: GaneshlondheMatter/MatterVerse-Automation
+2025-12-08T13:49:26.1754996Z   token: ***
+2025-12-08T13:49:26.1755370Z   ssh-strict: true
+2025-12-08T13:49:26.1755741Z   persist-credentials: true
+2025-12-08T13:49:26.1756140Z   clean: true
+2025-12-08T13:49:26.1756503Z   sparse-checkout-cone-mode: true
+2025-12-08T13:49:26.1756989Z   fetch-depth: 1
+2025-12-08T13:49:26.1757327Z   fetch-tags: false
+2025-12-08T13:49:26.1757711Z   submodules: false
+2025-12-08T13:49:26.1758073Z   set-safe-directory: true
+2025-12-08T13:49:26.1758822Z ##[endgroup]
+2025-12-08T13:49:29.1281079Z Syncing repository: GaneshlondheMatter/MatterVerse-Automation
+2025-12-08T13:49:29.1287783Z ##[group]Getting Git version info
+2025-12-08T13:49:29.1289724Z Working directory is 'C:\MV-Automation\actions-runner\_work\MatterVerse-Automation\MatterVerse-Automation'
+2025-12-08T13:49:29.2307158Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe version
+2025-12-08T13:49:29.4359201Z git version 2.51.0.windows.2
+2025-12-08T13:49:29.5445104Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe lfs version
+2025-12-08T13:49:30.6233076Z git-lfs/3.7.0 (GitHub; windows amd64; go 1.24.4; git 92dddf56)
+2025-12-08T13:49:30.6508791Z ##[endgroup]
+2025-12-08T13:49:30.6584238Z Copying 'C:\Users\ganesh.londhe\.gitconfig' to 'C:\MV-Automation\actions-runner\_work\_temp\269b34d7-21b4-45d0-b606-211beac1b70a\.gitconfig'
+2025-12-08T13:49:30.6685633Z Temporarily overriding HOME='C:\MV-Automation\actions-runner\_work\_temp\269b34d7-21b4-45d0-b606-211beac1b70a' before making global git config changes
+2025-12-08T13:49:30.6688061Z Adding repository directory to the temporary git global config as a safe directory
+2025-12-08T13:49:30.6718966Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe config --global --add safe.directory C:\MV-Automation\actions-runner\_work\MatterVerse-Automation\MatterVerse-Automation
+2025-12-08T13:49:30.9182115Z Deleting the contents of 'C:\MV-Automation\actions-runner\_work\MatterVerse-Automation\MatterVerse-Automation'
+2025-12-08T13:49:30.9230235Z ##[group]Initializing the repository
+2025-12-08T13:49:30.9257311Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe init C:\MV-Automation\actions-runner\_work\MatterVerse-Automation\MatterVerse-Automation
+2025-12-08T13:49:31.2735657Z Initialized empty Git repository in C:/MV-Automation/actions-runner/_work/MatterVerse-Automation/MatterVerse-Automation/.git/
+2025-12-08T13:49:31.2881140Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe remote add origin https://github.com/GaneshlondheMatter/MatterVerse-Automation
+2025-12-08T13:49:31.5480343Z ##[endgroup]
+2025-12-08T13:49:31.5487841Z ##[group]Disabling automatic garbage collection
+2025-12-08T13:49:31.5508688Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe config --local gc.auto 0
+2025-12-08T13:49:31.7890318Z ##[endgroup]
+2025-12-08T13:49:31.7891875Z ##[group]Setting up auth
+2025-12-08T13:49:31.7942914Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe config --local --name-only --get-regexp core\.sshCommand
+2025-12-08T13:49:32.0379684Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2025-12-08T13:49:37.5105501Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2025-12-08T13:49:37.7097690Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2025-12-08T13:49:41.9470884Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2025-12-08T13:49:42.1668898Z ##[endgroup]
+2025-12-08T13:49:42.1695728Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe lfs install --local
+2025-12-08T13:49:45.6412235Z Updated Git hooks.
+2025-12-08T13:49:45.6413631Z Git LFS initialized.
+2025-12-08T13:49:45.6624989Z ##[group]Fetching the repository
+2025-12-08T13:49:45.6676465Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe -c protocol.version=2 fetch --no-tags --prune --progress --no-recurse-submodules --depth=1 origin +ddd0dfdd9687a83253a81e0fb1f0a91686ddcddd:refs/remotes/origin/main
+2025-12-08T13:49:46.9416474Z remote: Enumerating objects: 21083, done.        
+2025-12-08T13:49:46.9419235Z remote: Counting objects:   0% (1/21083)        
+2025-12-08T13:49:46.9420740Z remote: Counting objects:   1% (211/21083)        
+2025-12-08T13:49:46.9421454Z remote: Counting objects:   2% (422/21083)        
+2025-12-08T13:49:46.9422064Z remote: Counting objects:   3% (633/21083)        
+2025-12-08T13:49:46.9422715Z remote: Counting objects:   4% (844/21083)        
+2025-12-08T13:49:46.9423594Z remote: Counting objects:   5% (1055/21083)        
+2025-12-08T13:49:46.9424621Z remote: Counting objects:   6% (1265/21083)        
+2025-12-08T13:49:46.9425908Z remote: Counting objects:   7% (1476/21083)        
+2025-12-08T13:49:46.9427265Z remote: Counting objects:   8% (1687/21083)        
+2025-12-08T13:49:46.9428476Z remote: Counting objects:   9% (1898/21083)        
+2025-12-08T13:49:46.9429790Z remote: Counting objects:  10% (2109/21083)        
+2025-12-08T13:49:46.9431556Z remote: Counting objects:  11% (2320/21083)        
+2025-12-08T13:49:46.9435102Z remote: Counting objects:  12% (2530/21083)        
+2025-12-08T13:49:46.9437356Z remote: Counting objects:  13% (2741/21083)        
+2025-12-08T13:49:46.9439054Z remote: Counting objects:  14% (2952/21083)        
+2025-12-08T13:49:46.9440416Z remote: Counting objects:  15% (3163/21083)        
+2025-12-08T13:49:46.9441147Z remote: Counting objects:  16% (3374/21083)        
+2025-12-08T13:49:46.9441497Z remote: Counting objects:  17% (3585/21083)        
+2025-12-08T13:49:46.9441896Z remote: Counting objects:  18% (3795/21083)        
+2025-12-08T13:49:46.9442231Z remote: Counting objects:  19% (4006/21083)        
+2025-12-08T13:49:46.9442579Z remote: Counting objects:  20% (4217/21083)        
+2025-12-08T13:49:46.9443840Z remote: Counting objects:  21% (4428/21083)        
+2025-12-08T13:49:46.9445987Z remote: Counting objects:  22% (4639/21083)        
+2025-12-08T13:49:46.9446748Z remote: Counting objects:  23% (4850/21083)        
+2025-12-08T13:49:46.9447115Z remote: Counting objects:  24% (5060/21083)        
+2025-12-08T13:49:46.9447489Z remote: Counting objects:  25% (5271/21083)        
+2025-12-08T13:49:46.9449244Z remote: Counting objects:  26% (5482/21083)        
+2025-12-08T13:49:46.9449575Z remote: Counting objects:  27% (5693/21083)        
+2025-12-08T13:49:46.9449884Z remote: Counting objects:  28% (5904/21083)        
+2025-12-08T13:49:46.9450193Z remote: Counting objects:  29% (6115/21083)        
+2025-12-08T13:49:46.9450482Z remote: Counting objects:  30% (6325/21083)        
+2025-12-08T13:49:46.9451181Z remote: Counting objects:  31% (6536/21083)        
+2025-12-08T13:49:46.9452094Z remote: Counting objects:  32% (6747/21083)        
+2025-12-08T13:49:46.9453069Z remote: Counting objects:  33% (6958/21083)        
+2025-12-08T13:49:46.9453950Z remote: Counting objects:  34% (7169/21083)        
+2025-12-08T13:49:46.9454801Z remote: Counting objects:  35% (7380/21083)        
+2025-12-08T13:49:46.9455670Z remote: Counting objects:  36% (7590/21083)        
+2025-12-08T13:49:46.9456506Z remote: Counting objects:  37% (7801/21083)        
+2025-12-08T13:49:46.9457399Z remote: Counting objects:  38% (8012/21083)        
+2025-12-08T13:49:46.9458263Z remote: Counting objects:  39% (8223/21083)        
+2025-12-08T13:49:46.9460745Z remote: Counting objects:  40% (8434/21083)        
+2025-12-08T13:49:46.9461633Z remote: Counting objects:  41% (8645/21083)        
+2025-12-08T13:49:46.9462473Z remote: Counting objects:  42% (8855/21083)        
+2025-12-08T13:49:46.9463351Z remote: Counting objects:  43% (9066/21083)        
+2025-12-08T13:49:46.9464187Z remote: Counting objects:  44% (9277/21083)        
+2025-12-08T13:49:46.9465064Z remote: Counting objects:  45% (9488/21083)        
+2025-12-08T13:49:46.9465939Z remote: Counting objects:  46% (9699/21083)        
+2025-12-08T13:49:46.9466831Z remote: Counting objects:  47% (9910/21083)        
+2025-12-08T13:49:46.9467742Z remote: Counting objects:  48% (10120/21083)        
+2025-12-08T13:49:46.9468655Z remote: Counting objects:  49% (10331/21083)        
+2025-12-08T13:49:46.9469573Z remote: Counting objects:  50% (10542/21083)        
+2025-12-08T13:49:46.9470475Z remote: Counting objects:  51% (10753/21083)        
+2025-12-08T13:49:46.9471679Z remote: Counting objects:  52% (10964/21083)        
+2025-12-08T13:49:46.9472658Z remote: Counting objects:  53% (11174/21083)        
+2025-12-08T13:49:46.9473531Z remote: Counting objects:  54% (11385/21083)        
+2025-12-08T13:49:46.9474430Z remote: Counting objects:  55% (11596/21083)        
+2025-12-08T13:49:46.9480214Z remote: Counting objects:  56% (11807/21083)        
+2025-12-08T13:49:46.9481334Z remote: Counting objects:  57% (12018/21083)        
+2025-12-08T13:49:46.9482275Z remote: Counting objects:  58% (12229/21083)        
+2025-12-08T13:49:46.9483199Z remote: Counting objects:  59% (12439/21083)        
+2025-12-08T13:49:46.9484079Z remote: Counting objects:  60% (12650/21083)        
+2025-12-08T13:49:46.9484944Z remote: Counting objects:  61% (12861/21083)        
+2025-12-08T13:49:46.9485811Z remote: Counting objects:  62% (13072/21083)        
+2025-12-08T13:49:46.9486721Z remote: Counting objects:  63% (13283/21083)        
+2025-12-08T13:49:46.9487576Z remote: Counting objects:  64% (13494/21083)        
+2025-12-08T13:49:46.9488436Z remote: Counting objects:  65% (13704/21083)        
+2025-12-08T13:49:46.9489306Z remote: Counting objects:  66% (13915/21083)        
+2025-12-08T13:49:46.9490145Z remote: Counting objects:  67% (14126/21083)        
+2025-12-08T13:49:46.9491003Z remote: Counting objects:  68% (14337/21083)        
+2025-12-08T13:49:46.9491869Z remote: Counting objects:  69% (14548/21083)        
+2025-12-08T13:49:46.9492723Z remote: Counting objects:  70% (14759/21083)        
+2025-12-08T13:49:46.9493586Z remote: Counting objects:  71% (14969/21083)        
+2025-12-08T13:49:46.9494431Z remote: Counting objects:  72% (15180/21083)        
+2025-12-08T13:49:46.9495300Z remote: Counting objects:  73% (15391/21083)        
+2025-12-08T13:49:46.9496138Z remote: Counting objects:  74% (15602/21083)        
+2025-12-08T13:49:46.9498752Z remote: Counting objects:  75% (15813/21083)        
+2025-12-08T13:49:46.9499599Z remote: Counting objects:  76% (16024/21083)        
+2025-12-08T13:49:46.9500448Z remote: Counting objects:  77% (16234/21083)        
+2025-12-08T13:49:46.9501292Z remote: Counting objects:  78% (16445/21083)        
+2025-12-08T13:49:46.9502128Z remote: Counting objects:  79% (16656/21083)        
+2025-12-08T13:49:46.9502976Z remote: Counting objects:  80% (16867/21083)        
+2025-12-08T13:49:46.9503810Z remote: Counting objects:  81% (17078/21083)        
+2025-12-08T13:49:46.9504677Z remote: Counting objects:  82% (17289/21083)        
+2025-12-08T13:49:46.9505521Z remote: Counting objects:  83% (17499/21083)        
+2025-12-08T13:49:46.9506363Z remote: Counting objects:  84% (17710/21083)        
+2025-12-08T13:49:46.9507202Z remote: Counting objects:  85% (17921/21083)        
+2025-12-08T13:49:46.9508034Z remote: Counting objects:  86% (18132/21083)        
+2025-12-08T13:49:46.9508888Z remote: Counting objects:  87% (18343/21083)        
+2025-12-08T13:49:46.9509736Z remote: Counting objects:  88% (18554/21083)        
+2025-12-08T13:49:46.9511234Z remote: Counting objects:  89% (18764/21083)        
+2025-12-08T13:49:46.9512079Z remote: Counting objects:  90% (18975/21083)        
+2025-12-08T13:49:46.9512936Z remote: Counting objects:  91% (19186/21083)        
+2025-12-08T13:49:46.9513779Z remote: Counting objects:  92% (19397/21083)        
+2025-12-08T13:49:46.9514618Z remote: Counting objects:  93% (19608/21083)        
+2025-12-08T13:49:46.9515458Z remote: Counting objects:  94% (19819/21083)        
+2025-12-08T13:49:46.9516295Z remote: Counting objects:  95% (20029/21083)        
+2025-12-08T13:49:46.9517459Z remote: Counting objects:  96% (20240/21083)        
+2025-12-08T13:49:46.9518324Z remote: Counting objects:  97% (20451/21083)        
+2025-12-08T13:49:46.9519158Z remote: Counting objects:  98% (20662/21083)        
+2025-12-08T13:49:46.9520023Z remote: Counting objects:  99% (20873/21083)        
+2025-12-08T13:49:46.9520870Z remote: Counting objects: 100% (21083/21083)        
+2025-12-08T13:49:46.9521815Z remote: Counting objects: 100% (21083/21083), done.        
+2025-12-08T13:49:46.9522904Z remote: Compressing objects:   0% (1/15362)        
+2025-12-08T13:49:46.9523849Z remote: Compressing objects:   1% (154/15362)        
+2025-12-08T13:49:46.9524829Z remote: Compressing objects:   2% (308/15362)        
+2025-12-08T13:49:46.9525773Z remote: Compressing objects:   3% (461/15362)        
+2025-12-08T13:49:46.9526746Z remote: Compressing objects:   4% (615/15362)        
+2025-12-08T13:49:46.9527673Z remote: Compressing objects:   5% (769/15362)        
+2025-12-08T13:49:46.9568583Z remote: Compressing objects:   6% (922/15362)        
+2025-12-08T13:49:46.9571080Z remote: Compressing objects:   7% (1076/15362)        
+2025-12-08T13:49:46.9572846Z remote: Compressing objects:   8% (1229/15362)        
+2025-12-08T13:49:46.9574866Z remote: Compressing objects:   9% (1383/15362)        
+2025-12-08T13:49:46.9577704Z remote: Compressing objects:  10% (1537/15362)        
+2025-12-08T13:49:46.9579413Z remote: Compressing objects:  11% (1690/15362)        
+2025-12-08T13:49:46.9581098Z remote: Compressing objects:  12% (1844/15362)        
+2025-12-08T13:49:46.9582775Z remote: Compressing objects:  13% (1998/15362)        
+2025-12-08T13:49:46.9584525Z remote: Compressing objects:  14% (2151/15362)        
+2025-12-08T13:49:46.9586235Z remote: Compressing objects:  15% (2305/15362)        
+2025-12-08T13:49:46.9587932Z remote: Compressing objects:  16% (2458/15362)        
+2025-12-08T13:49:46.9589683Z remote: Compressing objects:  17% (2612/15362)        
+2025-12-08T13:49:46.9591475Z remote: Compressing objects:  18% (2766/15362)        
+2025-12-08T13:49:46.9593145Z remote: Compressing objects:  19% (2919/15362)        
+2025-12-08T13:49:46.9595139Z remote: Compressing objects:  20% (3073/15362)        
+2025-12-08T13:49:46.9596916Z remote: Compressing objects:  21% (3227/15362)        
+2025-12-08T13:49:46.9600284Z remote: Compressing objects:  22% (3380/15362)        
+2025-12-08T13:49:46.9600961Z remote: Compressing objects:  23% (3534/15362)        
+2025-12-08T13:49:46.9601539Z remote: Compressing objects:  24% (3687/15362)        
+2025-12-08T13:49:46.9602512Z remote: Compressing objects:  25% (3841/15362)        
+2025-12-08T13:49:46.9603416Z remote: Compressing objects:  26% (3995/15362)        
+2025-12-08T13:49:46.9604567Z remote: Compressing objects:  27% (4148/15362)        
+2025-12-08T13:49:46.9606549Z remote: Compressing objects:  28% (4302/15362)        
+2025-12-08T13:49:46.9608402Z remote: Compressing objects:  29% (4455/15362)        
+2025-12-08T13:49:46.9610074Z remote: Compressing objects:  30% (4609/15362)        
+2025-12-08T13:49:46.9611715Z remote: Compressing objects:  31% (4763/15362)        
+2025-12-08T13:49:46.9613362Z remote: Compressing objects:  32% (4916/15362)        
+2025-12-08T13:49:46.9615067Z remote: Compressing objects:  33% (5070/15362)        
+2025-12-08T13:49:46.9616782Z remote: Compressing objects:  34% (5224/15362)        
+2025-12-08T13:49:46.9618482Z remote: Compressing objects:  35% (5377/15362)        
+2025-12-08T13:49:46.9621228Z remote: Compressing objects:  36% (5531/15362)        
+2025-12-08T13:49:46.9622921Z remote: Compressing objects:  37% (5684/15362)        
+2025-12-08T13:49:46.9624925Z remote: Compressing objects:  38% (5838/15362)        
+2025-12-08T13:49:46.9626542Z remote: Compressing objects:  39% (5992/15362)        
+2025-12-08T13:49:46.9628125Z remote: Compressing objects:  40% (6145/15362)        
+2025-12-08T13:49:46.9629743Z remote: Compressing objects:  41% (6299/15362)        
+2025-12-08T13:49:46.9631402Z remote: Compressing objects:  42% (6453/15362)        
+2025-12-08T13:49:46.9633071Z remote: Compressing objects:  43% (6606/15362)        
+2025-12-08T13:49:46.9634735Z remote: Compressing objects:  44% (6760/15362)        
+2025-12-08T13:49:46.9636366Z remote: Compressing objects:  45% (6913/15362)        
+2025-12-08T13:49:46.9638446Z remote: Compressing objects:  46% (7067/15362)        
+2025-12-08T13:49:46.9640093Z remote: Compressing objects:  47% (7221/15362)        
+2025-12-08T13:49:46.9641759Z remote: Compressing objects:  48% (7374/15362)        
+2025-12-08T13:49:46.9643723Z remote: Compressing objects:  49% (7528/15362)        
+2025-12-08T13:49:46.9645410Z remote: Compressing objects:  50% (7681/15362)        
+2025-12-08T13:49:46.9647106Z remote: Compressing objects:  51% (7835/15362)        
+2025-12-08T13:49:46.9648749Z remote: Compressing objects:  52% (7989/15362)        
+2025-12-08T13:49:46.9650428Z remote: Compressing objects:  53% (8142/15362)        
+2025-12-08T13:49:46.9652072Z remote: Compressing objects:  54% (8296/15362)        
+2025-12-08T13:49:46.9653773Z remote: Compressing objects:  55% (8450/15362)        
+2025-12-08T13:49:46.9655458Z remote: Compressing objects:  56% (8603/15362)        
+2025-12-08T13:49:46.9657092Z remote: Compressing objects:  57% (8757/15362)        
+2025-12-08T13:49:46.9658859Z remote: Compressing objects:  58% (8910/15362)        
+2025-12-08T13:49:46.9660521Z remote: Compressing objects:  59% (9064/15362)        
+2025-12-08T13:49:46.9662206Z remote: Compressing objects:  60% (9218/15362)        
+2025-12-08T13:49:46.9664045Z remote: Compressing objects:  61% (9371/15362)        
+2025-12-08T13:49:46.9665738Z remote: Compressing objects:  62% (9525/15362)        
+2025-12-08T13:49:46.9667431Z remote: Compressing objects:  63% (9679/15362)        
+2025-12-08T13:49:46.9669088Z remote: Compressing objects:  64% (9832/15362)        
+2025-12-08T13:49:46.9670783Z remote: Compressing objects:  65% (9986/15362)        
+2025-12-08T13:49:46.9672483Z remote: Compressing objects:  66% (10139/15362)        
+2025-12-08T13:49:46.9674239Z remote: Compressing objects:  67% (10293/15362)        
+2025-12-08T13:49:46.9675920Z remote: Compressing objects:  68% (10447/15362)        
+2025-12-08T13:49:46.9677644Z remote: Compressing objects:  69% (10600/15362)        
+2025-12-08T13:49:46.9682415Z remote: Compressing objects:  70% (10754/15362)        
+2025-12-08T13:49:46.9684356Z remote: Compressing objects:  71% (10908/15362)        
+2025-12-08T13:49:46.9686111Z remote: Compressing objects:  72% (11061/15362)        
+2025-12-08T13:49:46.9687784Z remote: Compressing objects:  73% (11215/15362)        
+2025-12-08T13:49:46.9689484Z remote: Compressing objects:  74% (11368/15362)        
+2025-12-08T13:49:46.9691070Z remote: Compressing objects:  75% (11522/15362)        
+2025-12-08T13:49:46.9692707Z remote: Compressing objects:  76% (11676/15362)        
+2025-12-08T13:49:46.9694341Z remote: Compressing objects:  77% (11829/15362)        
+2025-12-08T13:49:46.9695971Z remote: Compressing objects:  78% (11983/15362)        
+2025-12-08T13:49:46.9697626Z remote: Compressing objects:  79% (12136/15362)        
+2025-12-08T13:49:46.9699251Z remote: Compressing objects:  80% (12290/15362)        
+2025-12-08T13:49:46.9700903Z remote: Compressing objects:  81% (12444/15362)        
+2025-12-08T13:49:46.9702536Z remote: Compressing objects:  82% (12597/15362)        
+2025-12-08T13:49:46.9704369Z remote: Compressing objects:  83% (12751/15362)        
+2025-12-08T13:49:46.9708135Z remote: Compressing objects:  84% (12905/15362)        
+2025-12-08T13:49:46.9709768Z remote: Compressing objects:  85% (13058/15362)        
+2025-12-08T13:49:46.9711300Z remote: Compressing objects:  86% (13212/15362)        
+2025-12-08T13:49:46.9712703Z remote: Compressing objects:  87% (13365/15362)        
+2025-12-08T13:49:46.9714341Z remote: Compressing objects:  88% (13519/15362)        
+2025-12-08T13:49:46.9715792Z remote: Compressing objects:  89% (13673/15362)        
+2025-12-08T13:49:46.9716956Z remote: Compressing objects:  90% (13826/15362)        
+2025-12-08T13:49:46.9718130Z remote: Compressing objects:  91% (13980/15362)        
+2025-12-08T13:49:46.9718805Z remote: Compressing objects:  92% (14134/15362)        
+2025-12-08T13:49:46.9719751Z remote: Compressing objects:  93% (14287/15362)        
+2025-12-08T13:49:46.9720767Z remote: Compressing objects:  94% (14441/15362)        
+2025-12-08T13:49:46.9721307Z remote: Compressing objects:  95% (14594/15362)        
+2025-12-08T13:49:46.9722223Z remote: Compressing objects:  96% (14748/15362)        
+2025-12-08T13:49:46.9722729Z remote: Compressing objects:  97% (14902/15362)        
+2025-12-08T13:49:46.9723611Z remote: Compressing objects:  98% (15055/15362)        
+2025-12-08T13:49:46.9724369Z remote: Compressing objects:  99% (15209/15362)        
+2025-12-08T13:49:46.9725040Z remote: Compressing objects: 100% (15362/15362)        
+2025-12-08T13:49:46.9725725Z remote: Compressing objects: 100% (15362/15362), done.        
+2025-12-08T13:49:47.5000025Z Receiving objects:   0% (1/21083)
+2025-12-08T13:49:47.8739520Z Receiving objects:   1% (211/21083)
+2025-12-08T13:49:48.1129518Z Receiving objects:   2% (422/21083)
+2025-12-08T13:49:48.2017671Z Receiving objects:   3% (633/21083), 484.00 KiB | 911.00 KiB/s
+2025-12-08T13:49:48.4719140Z Receiving objects:   4% (844/21083), 484.00 KiB | 911.00 KiB/s
+2025-12-08T13:49:49.4781980Z Receiving objects:   4% (917/21083), 1.11 MiB | 1.04 MiB/s    
+2025-12-08T13:49:50.5102954Z Receiving objects:   4% (917/21083), 2.34 MiB | 1.13 MiB/s
+2025-12-08T13:49:51.5265397Z Receiving objects:   4% (917/21083), 3.33 MiB | 1.07 MiB/s
+2025-12-08T13:49:53.8020924Z Receiving objects:   4% (917/21083), 4.25 MiB | 1.03 MiB/s
+2025-12-08T13:49:55.2396154Z Receiving objects:   4% (917/21083), 4.84 MiB | 762.00 KiB/s
+2025-12-08T13:49:55.7479400Z Receiving objects:   4% (917/21083), 4.97 MiB | 545.00 KiB/s
+2025-12-08T13:49:56.7487563Z Receiving objects:   4% (917/21083), 5.21 MiB | 470.00 KiB/s
+2025-12-08T13:49:57.7625737Z Receiving objects:   4% (931/21083), 6.65 MiB | 544.00 KiB/s
+2025-12-08T13:49:58.8751783Z Receiving objects:   4% (931/21083), 7.84 MiB | 590.00 KiB/s
+2025-12-08T13:49:59.8809430Z Receiving objects:   4% (931/21083), 8.23 MiB | 685.00 KiB/s
+2025-12-08T13:50:00.9747851Z Receiving objects:   4% (931/21083), 8.52 MiB | 783.00 KiB/s
+2025-12-08T13:50:01.9747242Z Receiving objects:   4% (931/21083), 8.70 MiB | 601.00 KiB/s
+2025-12-08T13:50:02.6440359Z Receiving objects:   4% (931/21083), 9.61 MiB | 496.00 KiB/s
+2025-12-08T13:50:03.7608958Z Receiving objects:   4% (931/21083), 9.83 MiB | 418.00 KiB/s
+2025-12-08T13:50:04.7674599Z Receiving objects:   4% (931/21083), 10.74 MiB | 526.00 KiB/s
+2025-12-08T13:50:05.8057008Z Receiving objects:   4% (931/21083), 11.98 MiB | 725.00 KiB/s
+2025-12-08T13:50:05.8595666Z Receiving objects:   4% (933/21083), 13.32 MiB | 979.00 KiB/s
+2025-12-08T13:50:05.9042642Z Receiving objects:   5% (1055/21083), 13.32 MiB | 979.00 KiB/s
+2025-12-08T13:50:06.6437811Z Receiving objects:   6% (1265/21083), 13.32 MiB | 979.00 KiB/s
+2025-12-08T13:50:06.7055655Z Receiving objects:   6% (1412/21083), 13.71 MiB | 964.00 KiB/s
+2025-12-08T13:50:07.1657487Z Receiving objects:   7% (1476/21083), 13.71 MiB | 964.00 KiB/s
+2025-12-08T13:50:07.1759165Z Receiving objects:   8% (1687/21083), 13.78 MiB | 823.00 KiB/s
+2025-12-08T13:50:07.3306170Z Receiving objects:   9% (1898/21083), 13.78 MiB | 823.00 KiB/s
+2025-12-08T13:50:07.5635150Z Receiving objects:  10% (2109/21083), 13.78 MiB | 823.00 KiB/s
+2025-12-08T13:50:07.6313642Z Receiving objects:  10% (2196/21083), 13.78 MiB | 823.00 KiB/s
+2025-12-08T13:50:07.7870910Z Receiving objects:  11% (2320/21083), 13.78 MiB | 823.00 KiB/s
+2025-12-08T13:50:08.5680541Z Receiving objects:  12% (2530/21083), 14.32 MiB | 913.00 KiB/s
+2025-12-08T13:50:08.7533422Z Receiving objects:  12% (2602/21083), 14.39 MiB | 813.00 KiB/s
+2025-12-08T13:50:08.9846067Z Receiving objects:  13% (2741/21083), 14.39 MiB | 813.00 KiB/s
+2025-12-08T13:50:09.1111842Z Receiving objects:  14% (2952/21083), 14.39 MiB | 813.00 KiB/s
+2025-12-08T13:50:10.0593070Z Receiving objects:  15% (3163/21083), 14.53 MiB | 733.00 KiB/s
+2025-12-08T13:50:10.1193603Z Receiving objects:  15% (3342/21083), 14.66 MiB | 610.00 KiB/s
+2025-12-08T13:50:10.7081988Z Receiving objects:  16% (3374/21083), 14.66 MiB | 610.00 KiB/s
+2025-12-08T13:50:11.7910690Z Receiving objects:  16% (3400/21083), 15.04 MiB | 528.00 KiB/s
+2025-12-08T13:50:12.6072122Z Receiving objects:  16% (3471/21083), 15.36 MiB | 350.00 KiB/s
+2025-12-08T13:50:13.3627526Z Receiving objects:  16% (3495/21083), 15.46 MiB | 305.00 KiB/s
+2025-12-08T13:50:14.0292035Z Receiving objects:  17% (3585/21083), 15.78 MiB | 264.00 KiB/s
+2025-12-08T13:50:14.6574455Z Receiving objects:  17% (3593/21083), 15.81 MiB | 263.00 KiB/s
+2025-12-08T13:50:15.0491259Z Receiving objects:  17% (3669/21083), 15.88 MiB | 252.00 KiB/s
+2025-12-08T13:50:15.7103581Z Receiving objects:  18% (3795/21083), 16.07 MiB | 290.00 KiB/s
+2025-12-08T13:50:15.7542863Z Receiving objects:  18% (4004/21083), 16.45 MiB | 288.00 KiB/s
+2025-12-08T13:50:16.3302903Z Receiving objects:  19% (4006/21083), 16.45 MiB | 288.00 KiB/s
+2025-12-08T13:50:16.6989952Z Receiving objects:  20% (4217/21083), 16.59 MiB | 280.00 KiB/s
+2025-12-08T13:50:17.6469748Z Receiving objects:  20% (4225/21083), 16.59 MiB | 280.00 KiB/s
+2025-12-08T13:50:18.3481760Z Receiving objects:  20% (4230/21083), 17.56 MiB | 401.00 KiB/s
+2025-12-08T13:50:18.5092771Z Receiving objects:  21% (4428/21083), 17.93 MiB | 453.00 KiB/s
+2025-12-08T13:50:18.6357981Z Receiving objects:  22% (4639/21083), 17.93 MiB | 453.00 KiB/s
+2025-12-08T13:50:18.6527798Z Receiving objects:  22% (4713/21083), 17.93 MiB | 453.00 KiB/s
+2025-12-08T13:50:19.3178985Z Receiving objects:  23% (4850/21083), 17.93 MiB | 453.00 KiB/s
+2025-12-08T13:50:19.4025973Z Receiving objects:  24% (5060/21083), 18.54 MiB | 528.00 KiB/s
+2025-12-08T13:50:19.7879513Z Receiving objects:  25% (5271/21083), 18.54 MiB | 528.00 KiB/s
+2025-12-08T13:50:20.2643120Z Receiving objects:  25% (5461/21083), 18.54 MiB | 528.00 KiB/s
+2025-12-08T13:50:20.6131758Z Receiving objects:  26% (5482/21083), 19.01 MiB | 593.00 KiB/s
+2025-12-08T13:50:21.1717553Z Receiving objects:  26% (5579/21083), 19.07 MiB | 558.00 KiB/s
+2025-12-08T13:50:21.6342251Z Receiving objects:  27% (5693/21083), 19.39 MiB | 561.00 KiB/s
+2025-12-08T13:50:21.6514622Z Receiving objects:  27% (5885/21083), 19.58 MiB | 578.00 KiB/s
+2025-12-08T13:50:22.4272357Z Receiving objects:  28% (5904/21083), 19.58 MiB | 578.00 KiB/s
+2025-12-08T13:50:22.7135047Z Receiving objects:  29% (6115/21083), 19.91 MiB | 504.00 KiB/s
+2025-12-08T13:50:22.8113352Z Receiving objects:  29% (6277/21083), 20.45 MiB | 584.00 KiB/s
+2025-12-08T13:50:22.9635274Z Receiving objects:  30% (6325/21083), 20.45 MiB | 584.00 KiB/s
+2025-12-08T13:50:23.1246386Z Receiving objects:  31% (6536/21083), 20.45 MiB | 584.00 KiB/s
+2025-12-08T13:50:23.2455393Z Receiving objects:  32% (6747/21083), 20.45 MiB | 584.00 KiB/s
+2025-12-08T13:50:23.2994713Z Receiving objects:  33% (6958/21083), 21.11 MiB | 643.00 KiB/s
+2025-12-08T13:50:23.5375021Z Receiving objects:  34% (7169/21083), 21.11 MiB | 643.00 KiB/s
+2025-12-08T13:50:23.7195638Z Receiving objects:  35% (7380/21083), 21.11 MiB | 643.00 KiB/s
+2025-12-08T13:50:23.8696308Z Receiving objects:  35% (7448/21083), 21.11 MiB | 643.00 KiB/s
+2025-12-08T13:50:26.8443952Z Receiving objects:  36% (7590/21083), 21.62 MiB | 658.00 KiB/s
+2025-12-08T13:50:27.6863746Z Receiving objects:  36% (7716/21083), 21.85 MiB | 421.00 KiB/s
+2025-12-08T13:50:29.0423821Z Receiving objects:  36% (7716/21083), 21.86 MiB | 399.00 KiB/s
+2025-12-08T13:50:29.0444954Z Receiving objects:  36% (7762/21083), 21.96 MiB | 326.00 KiB/s
+2025-12-08T13:50:29.1075447Z Receiving objects:  37% (7801/21083), 21.96 MiB | 326.00 KiB/s
+2025-12-08T13:50:29.1680051Z Receiving objects:  38% (8012/21083), 21.96 MiB | 326.00 KiB/s
+2025-12-08T13:50:29.3562009Z Receiving objects:  39% (8223/21083), 21.96 MiB | 326.00 KiB/s
+2025-12-08T13:50:29.5336789Z Receiving objects:  40% (8434/21083), 21.96 MiB | 326.00 KiB/s
+2025-12-08T13:50:29.5361027Z Receiving objects:  41% (8645/21083), 21.96 MiB | 326.00 KiB/s
+2025-12-08T13:50:29.6804311Z Receiving objects:  42% (8855/21083), 21.96 MiB | 326.00 KiB/s
+2025-12-08T13:50:29.7055502Z Receiving objects:  42% (8950/21083), 22.42 MiB | 349.00 KiB/s
+2025-12-08T13:50:29.7367732Z Receiving objects:  43% (9066/21083), 22.42 MiB | 349.00 KiB/s
+2025-12-08T13:50:30.0520984Z Receiving objects:  44% (9277/21083), 22.42 MiB | 349.00 KiB/s
+2025-12-08T13:50:30.4813414Z Receiving objects:  45% (9488/21083), 23.15 MiB | 377.00 KiB/s
+2025-12-08T13:50:30.6876452Z Receiving objects:  46% (9699/21083), 23.15 MiB | 377.00 KiB/s
+2025-12-08T13:50:30.7820742Z Receiving objects:  46% (9765/21083), 23.72 MiB | 359.00 KiB/s
+2025-12-08T13:50:30.9076572Z Receiving objects:  47% (9910/21083), 23.72 MiB | 359.00 KiB/s
+2025-12-08T13:50:31.1761303Z Receiving objects:  48% (10120/21083), 23.72 MiB | 359.00 KiB/s
+2025-12-08T13:50:31.2176506Z Receiving objects:  49% (10331/21083), 23.72 MiB | 359.00 KiB/s
+2025-12-08T13:50:31.3194641Z Receiving objects:  50% (10542/21083), 24.36 MiB | 381.00 KiB/s
+2025-12-08T13:50:32.9985260Z Receiving objects:  51% (10753/21083), 24.36 MiB | 381.00 KiB/s
+2025-12-08T13:50:33.3294961Z Receiving objects:  51% (10805/21083), 24.89 MiB | 367.00 KiB/s
+2025-12-08T13:50:33.4242760Z Receiving objects:  52% (10964/21083), 24.89 MiB | 367.00 KiB/s
+2025-12-08T13:50:33.6869457Z Receiving objects:  53% (11174/21083), 24.89 MiB | 367.00 KiB/s
+2025-12-08T13:50:33.7118376Z Receiving objects:  54% (11385/21083), 25.20 MiB | 510.00 KiB/s
+2025-12-08T13:50:34.6695451Z Receiving objects:  54% (11450/21083), 25.20 MiB | 510.00 KiB/s
+2025-12-08T13:50:34.7664682Z Receiving objects:  55% (11596/21083), 25.43 MiB | 544.00 KiB/s
+2025-12-08T13:50:34.9579107Z Receiving objects:  55% (11604/21083), 25.43 MiB | 544.00 KiB/s
+2025-12-08T13:50:35.1376788Z Receiving objects:  56% (11807/21083), 25.61 MiB | 590.00 KiB/s
+2025-12-08T13:50:35.8714243Z Receiving objects:  57% (12018/21083), 25.61 MiB | 590.00 KiB/s
+2025-12-08T13:50:36.3822889Z Receiving objects:  57% (12041/21083), 25.93 MiB | 627.00 KiB/s
+2025-12-08T13:50:36.6353667Z Receiving objects:  58% (12229/21083), 26.00 MiB | 557.00 KiB/s
+2025-12-08T13:50:36.7620831Z Receiving objects:  59% (12439/21083), 26.36 MiB | 498.00 KiB/s
+2025-12-08T13:50:36.7676322Z Receiving objects:  59% (12623/21083), 26.36 MiB | 498.00 KiB/s
+2025-12-08T13:50:38.2406212Z Receiving objects:  60% (12650/21083), 26.36 MiB | 498.00 KiB/s
+2025-12-08T13:50:38.4350035Z Receiving objects:  60% (12800/21083), 26.77 MiB | 413.00 KiB/s
+2025-12-08T13:50:38.5178658Z Receiving objects:  61% (12861/21083), 26.77 MiB | 413.00 KiB/s
+2025-12-08T13:50:38.8264795Z Receiving objects:  62% (13072/21083), 26.77 MiB | 413.00 KiB/s
+2025-12-08T13:50:38.8404506Z Receiving objects:  62% (13173/21083), 27.32 MiB | 397.00 KiB/s
+2025-12-08T13:50:38.8721932Z Receiving objects:  63% (13283/21083), 27.32 MiB | 397.00 KiB/s
+2025-12-08T13:50:39.6530045Z Receiving objects:  64% (13494/21083), 27.32 MiB | 397.00 KiB/s
+2025-12-08T13:50:39.7711257Z Receiving objects:  65% (13704/21083), 27.84 MiB | 476.00 KiB/s
+2025-12-08T13:50:39.8247475Z Receiving objects:  65% (13784/21083), 27.84 MiB | 476.00 KiB/s
+2025-12-08T13:50:40.2117567Z Receiving objects:  66% (13915/21083), 27.84 MiB | 476.00 KiB/s
+2025-12-08T13:50:40.9484306Z Receiving objects:  67% (14126/21083), 27.97 MiB | 453.00 KiB/s
+2025-12-08T13:50:41.8289539Z Receiving objects:  67% (14209/21083), 28.23 MiB | 446.00 KiB/s
+2025-12-08T13:50:42.6026536Z Receiving objects:  67% (14236/21083), 28.28 MiB | 406.00 KiB/s
+2025-12-08T13:50:42.6518835Z Receiving objects:  68% (14337/21083), 28.52 MiB | 428.00 KiB/s
+2025-12-08T13:50:42.7764923Z Receiving objects:  69% (14548/21083), 28.52 MiB | 428.00 KiB/s
+2025-12-08T13:50:44.2843949Z Receiving objects:  69% (14612/21083), 29.25 MiB | 492.00 KiB/s
+2025-12-08T13:50:44.9286167Z Receiving objects:  69% (14664/21083), 29.92 MiB | 487.00 KiB/s
+2025-12-08T13:50:45.8098298Z Receiving objects:  69% (14664/21083), 30.00 MiB | 394.00 KiB/s
+2025-12-08T13:50:46.8673314Z Receiving objects:  69% (14664/21083), 30.08 MiB | 362.00 KiB/s
+2025-12-08T13:50:47.3868388Z Receiving objects:  69% (14664/21083), 30.23 MiB | 346.00 KiB/s
+2025-12-08T13:50:47.4144155Z Receiving objects:  70% (14759/21083), 30.43 MiB | 371.00 KiB/s
+2025-12-08T13:50:47.6420914Z Receiving objects:  71% (14969/21083), 30.43 MiB | 371.00 KiB/s
+2025-12-08T13:50:47.8235018Z Receiving objects:  72% (15180/21083), 30.43 MiB | 371.00 KiB/s
+2025-12-08T13:50:47.9322239Z Receiving objects:  72% (15234/21083), 30.43 MiB | 371.00 KiB/s
+2025-12-08T13:50:48.3178257Z Receiving objects:  73% (15391/21083), 30.79 MiB | 404.00 KiB/s
+2025-12-08T13:50:48.6751743Z Receiving objects:  74% (15602/21083), 30.79 MiB | 404.00 KiB/s
+2025-12-08T13:50:48.9043172Z Receiving objects:  75% (15813/21083), 31.13 MiB | 335.00 KiB/s
+2025-12-08T13:50:49.0666825Z Receiving objects:  75% (15842/21083), 31.37 MiB | 317.00 KiB/s
+2025-12-08T13:50:49.5810123Z Receiving objects:  76% (16024/21083), 31.37 MiB | 317.00 KiB/s
+2025-12-08T13:50:49.8297282Z Receiving objects:  77% (16234/21083), 31.68 MiB | 351.00 KiB/s
+2025-12-08T13:50:49.9277076Z Receiving objects:  77% (16390/21083), 31.68 MiB | 351.00 KiB/s
+2025-12-08T13:50:50.8491968Z Receiving objects:  78% (16445/21083), 32.12 MiB | 436.00 KiB/s
+2025-12-08T13:50:50.8647369Z Receiving objects:  78% (16640/21083), 32.64 MiB | 568.00 KiB/s
+2025-12-08T13:50:51.8340864Z Receiving objects:  79% (16656/21083), 32.64 MiB | 568.00 KiB/s
+2025-12-08T13:50:51.8843861Z Receiving objects:  79% (16813/21083), 33.42 MiB | 689.00 KiB/s
+2025-12-08T13:50:52.7510619Z Receiving objects:  80% (16867/21083), 33.42 MiB | 689.00 KiB/s
+2025-12-08T13:50:52.9021065Z Receiving objects:  81% (17078/21083), 33.85 MiB | 664.00 KiB/s
+2025-12-08T13:50:54.1765727Z Receiving objects:  81% (17156/21083), 33.85 MiB | 664.00 KiB/s
+2025-12-08T13:50:55.0362070Z Receiving objects:  81% (17204/21083), 34.14 MiB | 539.00 KiB/s
+2025-12-08T13:50:55.8227287Z Receiving objects:  81% (17204/21083), 34.26 MiB | 471.00 KiB/s
+2025-12-08T13:50:56.0599653Z Receiving objects:  82% (17289/21083), 34.32 MiB | 382.00 KiB/s
+2025-12-08T13:50:57.0334948Z Receiving objects:  82% (17330/21083), 34.32 MiB | 382.00 KiB/s
+2025-12-08T13:50:57.2753398Z Receiving objects:  82% (17454/21083), 34.61 MiB | 293.00 KiB/s
+2025-12-08T13:50:57.3531920Z Receiving objects:  83% (17499/21083), 34.61 MiB | 293.00 KiB/s
+2025-12-08T13:50:57.6449034Z Receiving objects:  84% (17710/21083), 34.61 MiB | 293.00 KiB/s
+2025-12-08T13:50:58.0864811Z Receiving objects:  85% (17921/21083), 34.82 MiB | 242.00 KiB/s
+2025-12-08T13:50:58.1116032Z Receiving objects:  85% (17999/21083), 34.86 MiB | 191.00 KiB/s
+2025-12-08T13:50:58.1328064Z Receiving objects:  86% (18132/21083), 34.86 MiB | 191.00 KiB/s
+2025-12-08T13:50:58.1461910Z Receiving objects:  87% (18343/21083), 34.86 MiB | 191.00 KiB/s
+2025-12-08T13:50:58.2106562Z Receiving objects:  88% (18554/21083), 34.86 MiB | 191.00 KiB/s
+2025-12-08T13:50:58.3153484Z Receiving objects:  89% (18764/21083), 34.86 MiB | 191.00 KiB/s
+2025-12-08T13:50:58.4418910Z Receiving objects:  90% (18975/21083), 34.86 MiB | 191.00 KiB/s
+2025-12-08T13:50:58.7306804Z Receiving objects:  91% (19186/21083), 34.86 MiB | 191.00 KiB/s
+2025-12-08T13:50:58.8930455Z Receiving objects:  92% (19397/21083), 35.23 MiB | 233.00 KiB/s
+2025-12-08T13:50:58.9799280Z Receiving objects:  92% (19531/21083), 35.23 MiB | 233.00 KiB/s
+2025-12-08T13:50:59.0552982Z Receiving objects:  93% (19608/21083), 35.23 MiB | 233.00 KiB/s
+2025-12-08T13:50:59.2116441Z Receiving objects:  94% (19819/21083), 35.23 MiB | 233.00 KiB/s
+2025-12-08T13:50:59.4282617Z Receiving objects:  95% (20029/21083), 35.82 MiB | 300.00 KiB/s
+2025-12-08T13:50:59.6585995Z Receiving objects:  96% (20240/21083), 35.82 MiB | 300.00 KiB/s
+2025-12-08T13:50:59.7550200Z Receiving objects:  97% (20451/21083), 35.82 MiB | 300.00 KiB/s
+2025-12-08T13:50:59.9105360Z Receiving objects:  98% (20662/21083), 36.42 MiB | 421.00 KiB/s
+2025-12-08T13:50:59.9106485Z Receiving objects:  98% (20862/21083), 36.42 MiB | 421.00 KiB/s
+2025-12-08T13:51:00.0000039Z Receiving objects:  99% (20873/21083), 36.42 MiB | 421.00 KiB/s
+2025-12-08T13:51:00.0005525Z remote: Total 21083 (delta 4970), reused 21080 (delta 4970), pack-reused 0 (from 0)        
+2025-12-08T13:51:00.0006955Z Receiving objects: 100% (21083/21083), 36.42 MiB | 421.00 KiB/s
+2025-12-08T13:51:00.0033445Z Receiving objects: 100% (21083/21083), 36.93 MiB | 520.00 KiB/s, done.
+2025-12-08T13:51:00.0112519Z Resolving deltas:   0% (0/4970)
+2025-12-08T13:51:00.0125843Z Resolving deltas:   1% (50/4970)
+2025-12-08T13:51:00.0182874Z Resolving deltas:   2% (100/4970)
+2025-12-08T13:51:00.0214935Z Resolving deltas:   3% (150/4970)
+2025-12-08T13:51:00.0219602Z Resolving deltas:   4% (199/4970)
+2025-12-08T13:51:00.0240330Z Resolving deltas:   5% (249/4970)
+2025-12-08T13:51:00.0248432Z Resolving deltas:   6% (299/4970)
+2025-12-08T13:51:00.0262690Z Resolving deltas:   7% (348/4970)
+2025-12-08T13:51:00.0265287Z Resolving deltas:   8% (398/4970)
+2025-12-08T13:51:00.0281224Z Resolving deltas:   9% (448/4970)
+2025-12-08T13:51:00.0290690Z Resolving deltas:  10% (497/4970)
+2025-12-08T13:51:00.0307435Z Resolving deltas:  11% (547/4970)
+2025-12-08T13:51:00.0329850Z Resolving deltas:  12% (597/4970)
+2025-12-08T13:51:00.0342360Z Resolving deltas:  13% (647/4970)
+2025-12-08T13:51:00.0365753Z Resolving deltas:  14% (696/4970)
+2025-12-08T13:51:00.0406565Z Resolving deltas:  15% (746/4970)
+2025-12-08T13:51:00.0448599Z Resolving deltas:  16% (796/4970)
+2025-12-08T13:51:00.0456912Z Resolving deltas:  17% (845/4970)
+2025-12-08T13:51:00.0475229Z Resolving deltas:  18% (895/4970)
+2025-12-08T13:51:00.0492376Z Resolving deltas:  19% (946/4970)
+2025-12-08T13:51:00.0522840Z Resolving deltas:  20% (994/4970)
+2025-12-08T13:51:00.0604534Z Resolving deltas:  21% (1044/4970)
+2025-12-08T13:51:00.0657719Z Resolving deltas:  22% (1095/4970)
+2025-12-08T13:51:00.0742536Z Resolving deltas:  23% (1144/4970)
+2025-12-08T13:51:00.0763841Z Resolving deltas:  24% (1193/4970)
+2025-12-08T13:51:00.0793380Z Resolving deltas:  25% (1243/4970)
+2025-12-08T13:51:00.0820988Z Resolving deltas:  26% (1293/4970)
+2025-12-08T13:51:00.0864252Z Resolving deltas:  27% (1342/4970)
+2025-12-08T13:51:00.0895146Z Resolving deltas:  28% (1392/4970)
+2025-12-08T13:51:00.0939371Z Resolving deltas:  29% (1442/4970)
+2025-12-08T13:51:00.0965049Z Resolving deltas:  30% (1491/4970)
+2025-12-08T13:51:00.0990042Z Resolving deltas:  31% (1541/4970)
+2025-12-08T13:51:00.1042218Z Resolving deltas:  32% (1591/4970)
+2025-12-08T13:51:00.1105474Z Resolving deltas:  33% (1641/4970)
+2025-12-08T13:51:00.1125726Z Resolving deltas:  34% (1690/4970)
+2025-12-08T13:51:00.1157419Z Resolving deltas:  35% (1740/4970)
+2025-12-08T13:51:00.1180178Z Resolving deltas:  36% (1790/4970)
+2025-12-08T13:51:00.1229215Z Resolving deltas:  37% (1839/4970)
+2025-12-08T13:51:00.1267069Z Resolving deltas:  38% (1889/4970)
+2025-12-08T13:51:00.1281575Z Resolving deltas:  39% (1939/4970)
+2025-12-08T13:51:00.1284108Z Resolving deltas:  40% (1988/4970)
+2025-12-08T13:51:00.1291490Z Resolving deltas:  41% (2038/4970)
+2025-12-08T13:51:00.1304953Z Resolving deltas:  42% (2088/4970)
+2025-12-08T13:51:00.1326092Z Resolving deltas:  43% (2138/4970)
+2025-12-08T13:51:00.1349676Z Resolving deltas:  44% (2187/4970)
+2025-12-08T13:51:00.1377940Z Resolving deltas:  45% (2237/4970)
+2025-12-08T13:51:00.1451512Z Resolving deltas:  46% (2287/4970)
+2025-12-08T13:51:00.1467726Z Resolving deltas:  47% (2338/4970)
+2025-12-08T13:51:00.1484063Z Resolving deltas:  48% (2386/4970)
+2025-12-08T13:51:00.1491024Z Resolving deltas:  49% (2436/4970)
+2025-12-08T13:51:00.1502887Z Resolving deltas:  50% (2485/4970)
+2025-12-08T13:51:00.1513240Z Resolving deltas:  51% (2536/4970)
+2025-12-08T13:51:00.1526704Z Resolving deltas:  52% (2585/4970)
+2025-12-08T13:51:00.1536709Z Resolving deltas:  53% (2635/4970)
+2025-12-08T13:51:00.1547550Z Resolving deltas:  54% (2684/4970)
+2025-12-08T13:51:00.1558519Z Resolving deltas:  55% (2734/4970)
+2025-12-08T13:51:00.1580579Z Resolving deltas:  56% (2785/4970)
+2025-12-08T13:51:00.1607787Z Resolving deltas:  57% (2833/4970)
+2025-12-08T13:51:00.1629009Z Resolving deltas:  58% (2883/4970)
+2025-12-08T13:51:00.1665587Z Resolving deltas:  59% (2933/4970)
+2025-12-08T13:51:00.1693018Z Resolving deltas:  60% (2982/4970)
+2025-12-08T13:51:00.1715767Z Resolving deltas:  61% (3032/4970)
+2025-12-08T13:51:00.1762771Z Resolving deltas:  62% (3082/4970)
+2025-12-08T13:51:00.1783544Z Resolving deltas:  63% (3133/4970)
+2025-12-08T13:51:00.1798135Z Resolving deltas:  64% (3181/4970)
+2025-12-08T13:51:00.1823367Z Resolving deltas:  65% (3232/4970)
+2025-12-08T13:51:00.1841693Z Resolving deltas:  66% (3281/4970)
+2025-12-08T13:51:00.1844713Z Resolving deltas:  67% (3330/4970)
+2025-12-08T13:51:00.1847551Z Resolving deltas:  68% (3380/4970)
+2025-12-08T13:51:00.1887343Z Resolving deltas:  69% (3430/4970)
+2025-12-08T13:51:00.1919226Z Resolving deltas:  70% (3479/4970)
+2025-12-08T13:51:00.1939007Z Resolving deltas:  71% (3530/4970)
+2025-12-08T13:51:00.1959480Z Resolving deltas:  72% (3579/4970)
+2025-12-08T13:51:00.1989809Z Resolving deltas:  73% (3629/4970)
+2025-12-08T13:51:00.2018321Z Resolving deltas:  74% (3679/4970)
+2025-12-08T13:51:00.2053321Z Resolving deltas:  75% (3728/4970)
+2025-12-08T13:51:00.2063945Z Resolving deltas:  76% (3778/4970)
+2025-12-08T13:51:00.2078302Z Resolving deltas:  77% (3827/4970)
+2025-12-08T13:51:00.2089742Z Resolving deltas:  78% (3877/4970)
+2025-12-08T13:51:00.2100716Z Resolving deltas:  79% (3927/4970)
+2025-12-08T13:51:00.2110050Z Resolving deltas:  80% (3976/4970)
+2025-12-08T13:51:00.2117503Z Resolving deltas:  81% (4026/4970)
+2025-12-08T13:51:00.2127287Z Resolving deltas:  82% (4077/4970)
+2025-12-08T13:51:00.2135633Z Resolving deltas:  83% (4127/4970)
+2025-12-08T13:51:00.2144170Z Resolving deltas:  84% (4175/4970)
+2025-12-08T13:51:00.2156261Z Resolving deltas:  85% (4225/4970)
+2025-12-08T13:51:00.2166960Z Resolving deltas:  86% (4275/4970)
+2025-12-08T13:51:00.2182403Z Resolving deltas:  87% (4325/4970)
+2025-12-08T13:51:00.2192443Z Resolving deltas:  88% (4374/4970)
+2025-12-08T13:51:00.2201669Z Resolving deltas:  89% (4424/4970)
+2025-12-08T13:51:00.2210481Z Resolving deltas:  90% (4473/4970)
+2025-12-08T13:51:00.2227300Z Resolving deltas:  91% (4523/4970)
+2025-12-08T13:51:00.2243044Z Resolving deltas:  92% (4574/4970)
+2025-12-08T13:51:00.2249866Z Resolving deltas:  93% (4623/4970)
+2025-12-08T13:51:00.2266929Z Resolving deltas:  94% (4672/4970)
+2025-12-08T13:51:00.2295287Z Resolving deltas:  95% (4722/4970)
+2025-12-08T13:51:00.2326732Z Resolving deltas:  96% (4772/4970)
+2025-12-08T13:51:00.2394261Z Resolving deltas:  97% (4821/4970)
+2025-12-08T13:51:00.2418663Z Resolving deltas:  98% (4871/4970)
+2025-12-08T13:51:00.2431264Z Resolving deltas:  99% (4921/4970)
+2025-12-08T13:51:00.2434512Z Resolving deltas: 100% (4970/4970)
+2025-12-08T13:51:00.2435054Z Resolving deltas: 100% (4970/4970), done.
+2025-12-08T13:51:00.4095633Z From https://github.com/GaneshlondheMatter/MatterVerse-Automation
+2025-12-08T13:51:00.4096802Z  * [new ref]           ddd0dfdd9687a83253a81e0fb1f0a91686ddcddd -> origin/main
+2025-12-08T13:51:00.4961409Z ##[endgroup]
+2025-12-08T13:51:00.4961988Z ##[group]Determining the checkout info
+2025-12-08T13:51:00.4966284Z ##[endgroup]
+2025-12-08T13:51:00.4966841Z ##[group]Fetching LFS objects
+2025-12-08T13:51:00.4976778Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe lfs fetch origin refs/remotes/origin/main
+2025-12-08T13:51:04.4761202Z Fetching reference refs/remotes/origin/main
+2025-12-08T13:53:53.9760540Z ##[endgroup]
+2025-12-08T13:53:53.9762169Z ##[group]Checking out the ref
+2025-12-08T13:53:53.9789478Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe checkout --progress --force -B main refs/remotes/origin/main
+2025-12-08T13:54:02.3998831Z Updating files:   0% (10/36094)
+2025-12-08T13:54:03.4314632Z Updating files:   0% (234/36094)
+2025-12-08T13:54:04.0544454Z Updating files:   0% (289/36094)
+2025-12-08T13:54:04.4133725Z Updating files:   1% (361/36094)
+2025-12-08T13:54:05.3828904Z Updating files:   1% (472/36094)
+2025-12-08T13:54:05.4205874Z Updating files:   2% (722/36094)
+2025-12-08T13:54:06.7246873Z Updating files:   2% (728/36094)
+2025-12-08T13:54:07.4519980Z Updating files:   2% (794/36094)
+2025-12-08T13:54:08.0482295Z Updating files:   2% (956/36094)
+2025-12-08T13:54:08.4418914Z Updating files:   3% (1083/36094)
+2025-12-08T13:54:09.4519285Z Updating files:   3% (1166/36094)
+2025-12-08T13:54:09.6176876Z Updating files:   3% (1413/36094)
+2025-12-08T13:54:10.4619523Z Updating files:   4% (1444/36094)
+2025-12-08T13:54:11.0053636Z Updating files:   4% (1655/36094)
+2025-12-08T13:54:11.4663785Z Updating files:   5% (1805/36094)
+2025-12-08T13:54:12.2665645Z Updating files:   5% (1923/36094)
+2025-12-08T13:54:12.4641084Z Updating files:   6% (2166/36094)
+2025-12-08T13:54:13.3215033Z Updating files:   6% (2244/36094)
+2025-12-08T13:54:13.4772915Z Updating files:   7% (2527/36094)
+2025-12-08T13:54:14.4796413Z Updating files:   7% (2581/36094)
+2025-12-08T13:54:14.5780335Z Updating files:   7% (2859/36094)
+2025-12-08T13:54:15.4939427Z Updating files:   8% (2888/36094)
+2025-12-08T13:54:16.0610698Z Updating files:   8% (3138/36094)
+2025-12-08T13:54:16.5019584Z Updating files:   9% (3249/36094)
+2025-12-08T13:54:17.3530912Z Updating files:   9% (3366/36094)
+2025-12-08T13:54:17.5093197Z Updating files:  10% (3610/36094)
+2025-12-08T13:54:18.5180096Z Updating files:  10% (3659/36094)
+2025-12-08T13:54:18.6071174Z Updating files:  10% (3953/36094)
+2025-12-08T13:54:19.5349460Z Updating files:  11% (3971/36094)
+2025-12-08T13:54:20.9183342Z Updating files:  11% (4150/36094)
+2025-12-08T13:54:21.5326640Z Updating files:  11% (4257/36094)
+2025-12-08T13:54:21.6514848Z Updating files:  11% (4300/36094)
+2025-12-08T13:54:22.5403456Z Updating files:  12% (4332/36094)
+2025-12-08T13:54:22.9791158Z Updating files:  12% (4605/36094)
+2025-12-08T13:54:23.5475065Z Updating files:  13% (4693/36094)
+2025-12-08T13:54:24.6091800Z Updating files:  13% (4822/36094)
+2025-12-08T13:54:24.8670764Z Updating files:  13% (5007/36094)
+2025-12-08T13:54:25.5720189Z Updating files:  14% (5054/36094)
+2025-12-08T13:54:26.3269316Z Updating files:  14% (5215/36094)
+2025-12-08T13:54:26.5692748Z Updating files:  15% (5415/36094)
+2025-12-08T13:54:27.5682697Z Updating files:  15% (5487/36094)
+2025-12-08T13:54:28.2465768Z Updating files:  15% (5657/36094)
+2025-12-08T13:54:28.5900533Z Updating files:  16% (5776/36094)
+2025-12-08T13:54:29.5501391Z Updating files:  16% (5870/36094)
+2025-12-08T13:54:29.5819247Z Updating files:  17% (6136/36094)
+2025-12-08T13:54:30.5863638Z Updating files:  17% (6148/36094)
+2025-12-08T13:54:30.6786667Z Updating files:  17% (6471/36094)
+2025-12-08T13:54:31.5883336Z Updating files:  18% (6497/36094)
+2025-12-08T13:54:32.6490646Z Updating files:  18% (6778/36094)
+2025-12-08T13:54:33.0151854Z Updating files:  18% (6852/36094)
+2025-12-08T13:54:33.5967682Z Updating files:  19% (6858/36094)
+2025-12-08T13:54:34.6004722Z Updating files:  19% (6922/36094)
+2025-12-08T13:54:34.6168750Z Updating files:  19% (7214/36094)
+2025-12-08T13:54:35.6152207Z Updating files:  20% (7219/36094)
+2025-12-08T13:54:35.7671906Z Updating files:  20% (7536/36094)
+2025-12-08T13:54:36.6148448Z Updating files:  21% (7580/36094)
+2025-12-08T13:54:36.9450786Z Updating files:  21% (7849/36094)
+2025-12-08T13:54:37.6512986Z Updating files:  22% (7941/36094)
+2025-12-08T13:54:38.2945497Z Updating files:  22% (8142/36094)
+2025-12-08T13:54:38.6254436Z Updating files:  23% (8302/36094)
+2025-12-08T13:54:39.6292478Z Updating files:  23% (8389/36094)
+2025-12-08T13:54:39.8524255Z Updating files:  23% (8600/36094)
+2025-12-08T13:54:40.6504918Z Updating files:  24% (8663/36094)
+2025-12-08T13:54:40.9569111Z Updating files:  24% (8911/36094)
+2025-12-08T13:54:41.6547203Z Updating files:  25% (9024/36094)
+2025-12-08T13:54:41.9053830Z Updating files:  25% (9293/36094)
+2025-12-08T13:54:42.6551439Z Updating files:  26% (9385/36094)
+2025-12-08T13:54:42.8771822Z Updating files:  26% (9675/36094)
+2025-12-08T13:54:43.6594480Z Updating files:  27% (9746/36094)
+2025-12-08T13:54:44.2072946Z Updating files:  27% (9893/36094)
+2025-12-08T13:54:44.6636966Z Updating files:  28% (10107/36094)
+2025-12-08T13:54:45.2831707Z Updating files:  28% (10249/36094)
+2025-12-08T13:54:45.6715499Z Updating files:  29% (10468/36094)
+2025-12-08T13:54:46.6760726Z Updating files:  29% (10568/36094)
+2025-12-08T13:54:46.8251261Z Updating files:  29% (10792/36094)
+2025-12-08T13:54:47.7031158Z Updating files:  30% (10829/36094)
+2025-12-08T13:54:48.3814505Z Updating files:  30% (11046/36094)
+2025-12-08T13:54:48.6850088Z Updating files:  31% (11190/36094)
+2025-12-08T13:54:49.6909679Z Updating files:  31% (11282/36094)
+2025-12-08T13:54:49.8134396Z Updating files:  31% (11514/36094)
+2025-12-08T13:54:50.6934317Z Updating files:  32% (11551/36094)
+2025-12-08T13:54:51.3584578Z Updating files:  32% (11731/36094)
+2025-12-08T13:54:51.7060576Z Updating files:  33% (11912/36094)
+2025-12-08T13:54:52.6382863Z Updating files:  33% (12014/36094)
+2025-12-08T13:54:52.7155559Z Updating files:  34% (12272/36094)
+2025-12-08T13:54:53.7299006Z Updating files:  34% (12294/36094)
+2025-12-08T13:54:53.8414028Z Updating files:  34% (12611/36094)
+2025-12-08T13:54:54.7406308Z Updating files:  35% (12633/36094)
+2025-12-08T13:54:55.0070217Z Updating files:  35% (12919/36094)
+2025-12-08T13:54:55.7469269Z Updating files:  36% (12994/36094)
+2025-12-08T13:54:56.3369324Z Updating files:  36% (13207/36094)
+2025-12-08T13:54:56.9130152Z Updating files:  37% (13355/36094)
+2025-12-08T13:54:57.8498195Z Updating files:  37% (13408/36094)
+2025-12-08T13:54:58.7592396Z Updating files:  37% (13415/36094)
+2025-12-08T13:54:58.9254266Z Updating files:  37% (13664/36094)
+2025-12-08T13:54:59.7783092Z Updating files:  38% (13716/36094)
+2025-12-08T13:55:00.3373985Z Updating files:  38% (13941/36094)
+2025-12-08T13:55:00.7791987Z Updating files:  39% (14077/36094)
+2025-12-08T13:55:01.5672922Z Updating files:  39% (14204/36094)
+2025-12-08T13:55:01.7876130Z Updating files:  40% (14438/36094)
+2025-12-08T13:55:02.7904786Z Updating files:  40% (14494/36094)
+2025-12-08T13:55:02.8749978Z Updating files:  40% (14771/36094)
+2025-12-08T13:55:03.7929144Z Updating files:  41% (14799/36094)
+2025-12-08T13:55:04.1074965Z Updating files:  41% (15075/36094)
+2025-12-08T13:55:04.8065511Z Updating files:  42% (15160/36094)
+2025-12-08T13:55:05.4636026Z Updating files:  42% (15348/36094)
+2025-12-08T13:55:05.8114731Z Updating files:  43% (15521/36094)
+2025-12-08T13:55:06.8340414Z Updating files:  43% (15628/36094)
+2025-12-08T13:55:07.8325776Z Updating files:  43% (15712/36094)
+2025-12-08T13:55:08.2261272Z Updating files:  43% (15781/36094)
+2025-12-08T13:55:08.8367011Z Updating files:  44% (15882/36094)
+2025-12-08T13:55:09.8053220Z Updating files:  44% (15997/36094)
+2025-12-08T13:55:09.8427129Z Updating files:  45% (16243/36094)
+2025-12-08T13:55:10.8441955Z Updating files:  45% (16252/36094)
+2025-12-08T13:55:11.7619755Z Updating files:  45% (16476/36094)
+2025-12-08T13:55:11.8604969Z Updating files:  46% (16604/36094)
+2025-12-08T13:55:12.8643967Z Updating files:  46% (16619/36094)
+2025-12-08T13:55:13.1390490Z Updating files:  46% (16886/36094)
+2025-12-08T13:55:13.8673562Z Updating files:  47% (16965/36094)
+2025-12-08T13:55:14.3349967Z Updating files:  47% (17182/36094)
+2025-12-08T13:55:14.8755374Z Updating files:  48% (17326/36094)
+2025-12-08T13:55:15.4388839Z Updating files:  48% (17521/36094)
+2025-12-08T13:55:15.8801272Z Updating files:  49% (17687/36094)
+2025-12-08T13:55:16.2393486Z Updating files:  49% (17877/36094)
+2025-12-08T13:55:16.8870360Z Updating files:  50% (18047/36094)
+2025-12-08T13:55:17.0616933Z Updating files:  50% (18330/36094)
+2025-12-08T13:55:17.8645256Z Updating files:  51% (18408/36094)
+2025-12-08T13:55:17.8961043Z Updating files:  52% (18769/36094)
+2025-12-08T13:55:18.9015261Z Updating files:  52% (18782/36094)
+2025-12-08T13:55:18.9089589Z Updating files:  53% (19130/36094)
+2025-12-08T13:55:19.8791604Z Updating files:  53% (19132/36094)
+2025-12-08T13:55:19.9211884Z Updating files:  54% (19491/36094)
+2025-12-08T13:55:20.9135404Z Updating files:  54% (19507/36094)
+2025-12-08T13:55:20.9319936Z Updating files:  55% (19852/36094)
+2025-12-08T13:55:21.9304054Z Updating files:  55% (19857/36094)
+2025-12-08T13:55:22.0931994Z Updating files:  55% (20164/36094)
+2025-12-08T13:55:22.9313183Z Updating files:  56% (20213/36094)
+2025-12-08T13:55:23.1589016Z Updating files:  56% (20495/36094)
+2025-12-08T13:55:23.9440446Z Updating files:  57% (20574/36094)
+2025-12-08T13:55:24.4135021Z Updating files:  57% (20830/36094)
+2025-12-08T13:55:24.9557769Z Updating files:  58% (20935/36094)
+2025-12-08T13:55:25.6627130Z Updating files:  58% (21090/36094)
+2025-12-08T13:55:25.9584895Z Updating files:  59% (21296/36094)
+2025-12-08T13:55:26.7081441Z Updating files:  59% (21405/36094)
+2025-12-08T13:55:26.9649552Z Updating files:  60% (21657/36094)
+2025-12-08T13:55:27.7831425Z Updating files:  60% (21741/36094)
+2025-12-08T13:55:27.9683041Z Updating files:  61% (22018/36094)
+2025-12-08T13:55:28.8955331Z Updating files:  61% (22080/36094)
+2025-12-08T13:55:28.9703777Z Updating files:  62% (22379/36094)
+2025-12-08T13:55:29.9117800Z Updating files:  62% (22397/36094)
+2025-12-08T13:55:29.9742431Z Updating files:  63% (22740/36094)
+2025-12-08T13:55:30.9642574Z Updating files:  63% (22764/36094)
+2025-12-08T13:55:30.9799473Z Updating files:  64% (23101/36094)
+2025-12-08T13:55:32.0134902Z Updating files:  64% (23103/36094)
+2025-12-08T13:55:33.0795952Z Updating files:  64% (23294/36094)
+2025-12-08T13:55:33.5696220Z Updating files:  64% (23321/36094)
+2025-12-08T13:55:33.9912098Z Updating files:  65% (23462/36094)
+2025-12-08T13:55:34.6526236Z Updating files:  65% (23628/36094)
+2025-12-08T13:55:34.9942475Z Updating files:  66% (23823/36094)
+2025-12-08T13:55:35.8337853Z Updating files:  66% (23944/36094)
+2025-12-08T13:55:35.9971630Z Updating files:  67% (24183/36094)
+2025-12-08T13:55:36.8591516Z Updating files:  67% (24243/36094)
+2025-12-08T13:55:37.0069519Z Updating files:  68% (24544/36094)
+2025-12-08T13:55:38.0125427Z Updating files:  68% (24594/36094)
+2025-12-08T13:55:38.2130880Z Updating files:  68% (24847/36094)
+2025-12-08T13:55:39.0211786Z Updating files:  69% (24905/36094)
+2025-12-08T13:55:39.4149093Z Updating files:  69% (25162/36094)
+2025-12-08T13:55:40.1444334Z Updating files:  70% (25266/36094)
+2025-12-08T13:55:40.6149667Z Updating files:  70% (25487/36094)
+2025-12-08T13:55:41.0318480Z Updating files:  71% (25627/36094)
+2025-12-08T13:55:41.7160607Z Updating files:  71% (25768/36094)
+2025-12-08T13:55:42.0360427Z Updating files:  72% (25988/36094)
+2025-12-08T13:55:42.7649595Z Updating files:  72% (26103/36094)
+2025-12-08T13:55:43.0459911Z Updating files:  73% (26349/36094)
+2025-12-08T13:55:43.9480726Z Updating files:  73% (26422/36094)
+2025-12-08T13:55:44.0555696Z Updating files:  74% (26710/36094)
+2025-12-08T13:55:45.0634212Z Updating files:  74% (26746/36094)
+2025-12-08T13:55:45.1373833Z Updating files:  74% (27049/36094)
+2025-12-08T13:55:46.0701350Z Updating files:  75% (27071/36094)
+2025-12-08T13:55:46.6411926Z Updating files:  75% (27270/36094)
+2025-12-08T13:55:47.0824513Z Updating files:  76% (27432/36094)
+2025-12-08T13:55:47.5319864Z Updating files:  76% (27611/36094)
+2025-12-08T13:55:48.0974783Z Updating files:  77% (27793/36094)
+2025-12-08T13:55:48.6324698Z Updating files:  77% (27995/36094)
+2025-12-08T13:55:49.0997400Z Updating files:  78% (28154/36094)
+2025-12-08T13:55:49.6040016Z Updating files:  78% (28313/36094)
+2025-12-08T13:55:50.1033541Z Updating files:  79% (28515/36094)
+2025-12-08T13:55:50.7769715Z Updating files:  79% (28666/36094)
+2025-12-08T13:55:51.1026102Z Updating files:  80% (28876/36094)
+2025-12-08T13:55:51.6638836Z Updating files:  80% (28977/36094)
+2025-12-08T13:55:52.1025060Z Updating files:  81% (29237/36094)
+2025-12-08T13:55:52.6078187Z Updating files:  81% (29370/36094)
+2025-12-08T13:55:53.1122026Z Updating files:  82% (29598/36094)
+2025-12-08T13:55:53.7216826Z Updating files:  82% (29752/36094)
+2025-12-08T13:55:54.6539695Z Updating files:  83% (29959/36094)
+2025-12-08T13:55:55.2932791Z Updating files:  83% (30038/36094)
+2025-12-08T13:55:56.1282123Z Updating files:  83% (30041/36094)
+2025-12-08T13:55:56.6281260Z Updating files:  83% (30181/36094)
+2025-12-08T13:55:57.1372427Z Updating files:  84% (30319/36094)
+2025-12-08T13:55:57.6262593Z Updating files:  84% (30503/36094)
+2025-12-08T13:55:58.1432336Z Updating files:  85% (30680/36094)
+2025-12-08T13:55:58.7303302Z Updating files:  85% (30855/36094)
+2025-12-08T13:55:59.1431748Z Updating files:  86% (31041/36094)
+2025-12-08T13:55:59.5694044Z Updating files:  86% (31225/36094)
+2025-12-08T13:56:00.1566749Z Updating files:  87% (31402/36094)
+2025-12-08T13:56:00.4642909Z Updating files:  87% (31643/36094)
+2025-12-08T13:56:01.1651297Z Updating files:  88% (31763/36094)
+2025-12-08T13:56:01.3076063Z Updating files:  88% (32069/36094)
+2025-12-08T13:56:02.1766718Z Updating files:  89% (32124/36094)
+2025-12-08T13:56:02.2204676Z Updating files:  89% (32467/36094)
+2025-12-08T13:56:03.1911063Z Updating files:  90% (32485/36094)
+2025-12-08T13:56:03.5457536Z Updating files:  90% (32736/36094)
+2025-12-08T13:56:04.2053280Z Updating files:  91% (32846/36094)
+2025-12-08T13:56:04.7062854Z Updating files:  91% (33060/36094)
+2025-12-08T13:56:05.2330637Z Updating files:  92% (33207/36094)
+2025-12-08T13:56:06.2252763Z Updating files:  92% (33342/36094)
+2025-12-08T13:56:06.5571482Z Updating files:  92% (33470/36094)
+2025-12-08T13:56:07.2394409Z Updating files:  93% (33568/36094)
+2025-12-08T13:56:07.9502168Z Updating files:  93% (33718/36094)
+2025-12-08T13:56:08.2522854Z Updating files:  94% (33929/36094)
+2025-12-08T13:56:09.2687725Z Updating files:  94% (34018/36094)
+2025-12-08T13:56:09.3178804Z Updating files:  94% (34272/36094)
+2025-12-08T13:56:10.2698085Z Updating files:  95% (34290/36094)
+2025-12-08T13:56:10.5362002Z Updating files:  95% (34571/36094)
+2025-12-08T13:56:11.2724077Z Updating files:  96% (34651/36094)
+2025-12-08T13:56:11.6055744Z Updating files:  96% (34902/36094)
+2025-12-08T13:56:12.2832252Z Updating files:  97% (35012/36094)
+2025-12-08T13:56:12.6907666Z Updating files:  97% (35244/36094)
+2025-12-08T13:56:13.2885636Z Updating files:  98% (35373/36094)
+2025-12-08T13:56:13.8179539Z Updating files:  98% (35553/36094)
+2025-12-08T13:56:14.2996550Z Updating files:  99% (35734/36094)
+2025-12-08T13:56:14.9068274Z Updating files:  99% (35904/36094)
+2025-12-08T13:56:14.9069290Z Updating files: 100% (36094/36094)
+2025-12-08T13:56:14.9071292Z Updating files: 100% (36094/36094), done.
+2025-12-08T13:56:15.2352165Z branch 'main' set up to track 'origin/main'.
+2025-12-08T13:56:15.2354212Z Switched to a new branch 'main'
+2025-12-08T13:56:24.5075508Z ##[endgroup]
+2025-12-08T13:56:24.7865011Z [command]C:\Users\ganesh.londhe\AppData\Local\Programs\Git\cmd\git.exe log -1 --format='%H'
+2025-12-08T13:56:24.9709681Z 'ddd0dfdd9687a83253a81e0fb1f0a91686ddcddd'

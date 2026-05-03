@@ -1,0 +1,1858 @@
+[2025-12-08 14:36:44Z INFO HostContext] No proxy settings were found based on environmental variables (http_proxy/https_proxy/HTTP_PROXY/HTTPS_PROXY)
+[2025-12-08 14:36:44Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:44Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:44Z INFO HostContext] Well known config file 'Credentials': 'C:\MV-Automation\actions-runner\.credentials'
+[2025-12-08 14:36:44Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:44Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:44Z INFO HostContext] Well known config file 'Runner': 'C:\MV-Automation\actions-runner\.runner'
+[2025-12-08 14:36:44Z INFO Worker] Version: 2.329.0
+[2025-12-08 14:36:44Z INFO Worker] Commit: c76c59996c8fa32e989164a5a695efb12608ae5a
+[2025-12-08 14:36:44Z INFO Worker] Culture: en-IN
+[2025-12-08 14:36:44Z INFO Worker] UI Culture: en-US
+[2025-12-08 14:36:44Z INFO Worker] Waiting to receive the job message from the channel.
+[2025-12-08 14:36:44Z INFO ProcessChannel] Receiving message of length 25956, with hash 'cf7889829e28e6795d23a808b1515f60f662d1a3fa15997f4662b07e050edf0f'
+[2025-12-08 14:36:44Z INFO Worker] Message received.
+[2025-12-08 14:36:45Z INFO Worker] Job message:
+ {
+  "fileTable": [
+    ".github/workflows/android-tests.yml"
+  ],
+  "mask": [
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    }
+  ],
+  "steps": [
+    {
+      "type": "action",
+      "reference": {
+        "type": "repository",
+        "name": "actions/checkout",
+        "ref": "v3",
+        "repositoryType": "GitHub"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 16,
+        "col": 15,
+        "lit": "Checkout code"
+      },
+      "contextName": "__actions_checkout",
+      "inputs": {
+        "type": 2,
+        "file": 1,
+        "line": 19,
+        "col": 11,
+        "map": [
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 19,
+              "col": 11,
+              "lit": "lfs"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 19,
+              "col": 16,
+              "lit": "true"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "b19b28c5-d66d-45d3-a6e1-d19ce5f11776",
+      "name": "__actions_checkout"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "repository",
+        "name": "actions/setup-node",
+        "ref": "v3",
+        "repositoryType": "GitHub"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 21,
+        "col": 15,
+        "lit": "Set up Node.js"
+      },
+      "contextName": "__actions_setup-node",
+      "inputs": {
+        "type": 2,
+        "file": 1,
+        "line": 24,
+        "col": 11,
+        "map": [
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 24,
+              "col": 11,
+              "lit": "node-version"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 24,
+              "col": 25,
+              "lit": "20"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "972f9c22-d79e-4afa-9361-b6b9fca1dc1a",
+      "name": "__actions_setup-node"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 26,
+        "col": 15,
+        "lit": "Install dependencies"
+      },
+      "contextName": "__run",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 28,
+              "col": 14,
+              "lit": "npm install\nnpm install --save-dev appium wait-on allure-commandline\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 27,
+              "col": 16,
+              "lit": "cmd"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "7a63c3dd-7f54-4c2f-b555-6069144c9bff",
+      "name": "__run"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 32,
+        "col": 15,
+        "lit": "Fix Appium Permissions"
+      },
+      "contextName": "__run_2",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 34,
+              "col": 14,
+              "lit": "icacls \"node_modules\\.bin\\appium\" /grant Everyone:F /T"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 33,
+              "col": 16,
+              "lit": "cmd"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "7b9c81fc-3256-405c-8152-2c62df3fe093",
+      "name": "__run_2"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 36,
+        "col": 15,
+        "lit": "Start Appium Server"
+      },
+      "contextName": "__run_3",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 38,
+              "col": 14,
+              "lit": "start /B node_modules\\.bin\\appium --port 4723 --base-path /\necho Waiting for Appium to be ready...\nnpx wait-on http://localhost:4723/status\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 37,
+              "col": 16,
+              "lit": "cmd"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "bf95f74c-044f-4f1b-81eb-acd16a26efaa",
+      "name": "__run_3"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 43,
+        "col": 15,
+        "lit": "Fix WDIO permissions"
+      },
+      "contextName": "__run_4",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 45,
+              "col": 14,
+              "lit": "icacls \"node_modules\\.bin\\wdio\" /grant Everyone:F /T"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 44,
+              "col": 16,
+              "lit": "cmd"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "4697dd16-4b3f-443b-a5b6-a4e09865b2ed",
+      "name": "__run_4"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 47,
+        "col": 15,
+        "lit": "Prepare Screenshots Folder"
+      },
+      "contextName": "__run_5",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 49,
+              "col": 14,
+              "lit": "if not exist Screenshots mkdir Screenshots"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 48,
+              "col": 16,
+              "lit": "cmd"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "ccff8561-1800-4149-a8de-38aeddf901fd",
+      "name": "__run_5"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 51,
+        "col": 15,
+        "lit": "Run WDIO Android Tests"
+      },
+      "contextName": "__run_6",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 53,
+              "col": 14,
+              "lit": "node_modules\\.bin\\wdio run wdio.conf.js || exit 0"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 52,
+              "col": 16,
+              "lit": "cmd"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "9a847fbc-6872-4335-b6e7-a38776e3afc3",
+      "name": "__run_6"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 55,
+        "col": 15,
+        "lit": "Verify Screenshots"
+      },
+      "contextName": "__run_7",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 57,
+              "col": 14,
+              "lit": "dir Screenshots || echo No screenshots found"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 56,
+              "col": 16,
+              "lit": "cmd"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "fb753510-0538-4128-8c6e-fa7fcd89d528",
+      "name": "__run_7"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "repository",
+        "name": "actions/upload-artifact",
+        "ref": "v4",
+        "repositoryType": "GitHub"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 59,
+        "col": 15,
+        "lit": "Upload screenshots"
+      },
+      "contextName": "__actions_upload-artifact",
+      "inputs": {
+        "type": 2,
+        "file": 1,
+        "line": 63,
+        "col": 11,
+        "map": [
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 63,
+              "col": 11,
+              "lit": "name"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 63,
+              "col": 17,
+              "lit": "screenshots"
+            }
+          },
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 64,
+              "col": 11,
+              "lit": "path"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 64,
+              "col": 17,
+              "lit": "Screenshots\\**\\*.png"
+            }
+          },
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 65,
+              "col": 11,
+              "lit": "if-no-files-found"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 65,
+              "col": 30,
+              "lit": "ignore"
+            }
+          }
+        ]
+      },
+      "condition": "always()",
+      "id": "cf04d5b3-3cf3-4edb-9bbb-126e18d28f0b",
+      "name": "__actions_upload-artifact"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 67,
+        "col": 15,
+        "lit": "Generate Allure Report"
+      },
+      "contextName": "__run_8",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 69,
+              "col": 14,
+              "lit": "npx allure generate allure-results --clean -o allure-report"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 68,
+              "col": 16,
+              "lit": "cmd"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "4420d415-bbdd-43a9-93cc-5751bcf1ffe8",
+      "name": "__run_8"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "repository",
+        "name": "actions/upload-artifact",
+        "ref": "v4",
+        "repositoryType": "GitHub"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 71,
+        "col": 15,
+        "lit": "Upload Allure Report"
+      },
+      "contextName": "__actions_upload-artifact_2",
+      "inputs": {
+        "type": 2,
+        "file": 1,
+        "line": 75,
+        "col": 11,
+        "map": [
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 75,
+              "col": 11,
+              "lit": "name"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 75,
+              "col": 17,
+              "lit": "allure-report"
+            }
+          },
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 76,
+              "col": 11,
+              "lit": "path"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 76,
+              "col": 17,
+              "lit": "allure-report"
+            }
+          },
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 77,
+              "col": 11,
+              "lit": "if-no-files-found"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 77,
+              "col": 30,
+              "lit": "ignore"
+            }
+          }
+        ]
+      },
+      "condition": "always()",
+      "id": "1b7c7a42-2fa4-4759-b883-faa1ee4e8414",
+      "name": "__actions_upload-artifact_2"
+    }
+  ],
+  "variables": {
+    "ACTIONS_RUNNER_DEBUG": {
+      "value": "true",
+      "isSecret": true
+    },
+    "ACTIONS_STEP_DEBUG": {
+      "value": "true",
+      "isSecret": true
+    },
+    "Actions.EnableHttpRedirects": {
+      "value": "true"
+    },
+    "DistributedTask.AddWarningToNode12Action": {
+      "value": "true"
+    },
+    "DistributedTask.AddWarningToNode16Action": {
+      "value": "true"
+    },
+    "DistributedTask.AllowRunnerContainerHooks": {
+      "value": "true"
+    },
+    "DistributedTask.DeprecateStepOutputCommands": {
+      "value": "true"
+    },
+    "DistributedTask.DetailUntarFailure": {
+      "value": "true"
+    },
+    "DistributedTask.EnableCompositeActions": {
+      "value": "true"
+    },
+    "DistributedTask.EnableJobServerQueueTelemetry": {
+      "value": "true"
+    },
+    "DistributedTask.EnhancedAnnotations": {
+      "value": "true"
+    },
+    "DistributedTask.ForceGithubJavascriptActionsToNode16": {
+      "value": "true"
+    },
+    "DistributedTask.ForceGithubJavascriptActionsToNode20": {
+      "value": "true"
+    },
+    "DistributedTask.LogTemplateErrorsAsDebugMessages": {
+      "value": "true"
+    },
+    "DistributedTask.MarkJobAsFailedOnWorkerCrash": {
+      "value": "true"
+    },
+    "DistributedTask.NewActionMetadata": {
+      "value": "true"
+    },
+    "DistributedTask.UploadStepSummary": {
+      "value": "true"
+    },
+    "DistributedTask.UseActionArchiveCache": {
+      "value": "true"
+    },
+    "DistributedTask.UseWhich2": {
+      "value": "true"
+    },
+    "RunService.FixEmbeddedIssues": {
+      "value": "true"
+    },
+    "actions_add_check_run_id_to_job_context": {
+      "value": "true"
+    },
+    "actions_container_action_runner_temp": {
+      "value": "true"
+    },
+    "actions_display_helpful_actions_download_errors": {
+      "value": "true"
+    },
+    "actions_skip_retry_complete_job_upon_known_errors": {
+      "value": "true"
+    },
+    "actions_uses_cache_service_v2": {
+      "value": "true"
+    },
+    "github_token": {
+      "value": "***",
+      "isSecret": true
+    },
+    "system.from_run_service": {
+      "value": "true"
+    },
+    "system.github.job": {
+      "value": "android-tests"
+    },
+    "system.github.launch_endpoint": {
+      "value": "https://launch.actions.githubusercontent.com"
+    },
+    "system.github.results_endpoint": {
+      "value": "https://results-receiver.actions.githubusercontent.com/"
+    },
+    "system.github.results_upload_with_sdk": {
+      "value": "true"
+    },
+    "system.github.token": {
+      "value": "***",
+      "isSecret": true
+    },
+    "system.github.token.permissions": {
+      "value": "{\"Contents\":\"read\",\"Metadata\":\"read\",\"Packages\":\"read\"}"
+    },
+    "system.orchestrationId": {
+      "value": "53c1b203-a4fd-47b1-99a6-be1225ae2aa3.android-tests.__default"
+    },
+    "system.phaseDisplayName": {
+      "value": "android-tests"
+    },
+    "system.runner.lowdiskspacethreshold": {
+      "value": "100"
+    },
+    "system.runnerEnvironment": {
+      "value": "self-hosted"
+    },
+    "system.runnerGroupName": {
+      "value": "Default"
+    }
+  },
+  "messageType": "RunnerJobRequest",
+  "plan": {
+    "scopeIdentifier": "00000000-0000-0000-0000-000000000000",
+    "planType": "actions",
+    "version": 0,
+    "planId": "53c1b203-a4fd-47b1-99a6-be1225ae2aa3",
+    "planGroup": null,
+    "artifactUri": null,
+    "artifactLocation": null,
+    "definition": null,
+    "owner": null
+  },
+  "timeline": {
+    "id": "53c1b203-a4fd-47b1-99a6-be1225ae2aa3",
+    "changeId": 0,
+    "location": null
+  },
+  "jobId": "31b6caf4-9eac-5b3f-b969-5bac6342314b",
+  "jobDisplayName": "android-tests",
+  "jobName": "__default",
+  "requestId": 0,
+  "lockedUntil": "0001-01-01T00:00:00",
+  "resources": {
+    "endpoints": [
+      {
+        "data": {
+          "ServerId": "",
+          "ServerName": "",
+          "CacheServerUrl": "https://artifactcache.actions.githubusercontent.com/kKvzDkdwsyjm2ljplre7HHXYAgtiWljSzA8yMQntQ0gvgnw5mc/",
+          "FeedStreamUrl": "wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock",
+          "ResultsServiceUrl": "https://results-receiver.actions.githubusercontent.com/",
+          "PipelinesServiceUrl": "https://pipelinesghubeus22.actions.githubusercontent.com/kKvzDkdwsyjm2ljplre7HHXYAgtiWljSzA8yMQntQ0gvgnw5mc/",
+          "GenerateIdTokenUrl": ""
+        },
+        "name": "SystemVssConnection",
+        "url": "https://run-actions-1-azure-eastus.actions.githubusercontent.com/90/",
+        "authorization": {
+          "parameters": {
+            "AccessToken": "***"
+          },
+          "scheme": "OAuth"
+        },
+        "isShared": false,
+        "isReady": true
+      }
+    ]
+  },
+  "contextData": {
+    "github": {
+      "t": 2,
+      "d": [
+        {
+          "k": "ref",
+          "v": "refs/heads/main"
+        },
+        {
+          "k": "sha",
+          "v": "0a1299c1453a3f3dd58dae3a236d274398c9fcca"
+        },
+        {
+          "k": "repository",
+          "v": "GaneshlondheMatter/MatterVerse-Automation"
+        },
+        {
+          "k": "repository_owner",
+          "v": "GaneshlondheMatter"
+        },
+        {
+          "k": "repository_owner_id",
+          "v": "241096610"
+        },
+        {
+          "k": "repositoryUrl",
+          "v": "git://github.com/GaneshlondheMatter/MatterVerse-Automation.git"
+        },
+        {
+          "k": "run_id",
+          "v": "20031227003"
+        },
+        {
+          "k": "run_number",
+          "v": "47"
+        },
+        {
+          "k": "retention_days",
+          "v": "90"
+        },
+        {
+          "k": "run_attempt",
+          "v": "2"
+        },
+        {
+          "k": "artifact_cache_size_limit",
+          "v": "10"
+        },
+        {
+          "k": "repository_visibility",
+          "v": "public"
+        },
+        {
+          "k": "actor_id",
+          "v": "241096610"
+        },
+        {
+          "k": "actor",
+          "v": "GaneshlondheMatter"
+        },
+        {
+          "k": "workflow",
+          "v": "Android Appium Tests"
+        },
+        {
+          "k": "head_ref",
+          "v": ""
+        },
+        {
+          "k": "base_ref",
+          "v": ""
+        },
+        {
+          "k": "event_name",
+          "v": "push"
+        },
+        {
+          "k": "server_url",
+          "v": "https://github.com"
+        },
+        {
+          "k": "api_url",
+          "v": "https://api.github.com"
+        },
+        {
+          "k": "graphql_url",
+          "v": "https://api.github.com/graphql"
+        },
+        {
+          "k": "ref_name",
+          "v": "main"
+        },
+        {
+          "k": "ref_protected",
+          "v": false
+        },
+        {
+          "k": "ref_type",
+          "v": "branch"
+        },
+        {
+          "k": "secret_source",
+          "v": "Actions"
+        },
+        {
+          "k": "event",
+          "v": {
+            "t": 2,
+            "d": [
+              {
+                "k": "after",
+                "v": "0a1299c1453a3f3dd58dae3a236d274398c9fcca"
+              },
+              {
+                "k": "base_ref",
+                "v": null
+              },
+              {
+                "k": "before",
+                "v": "ddd0dfdd9687a83253a81e0fb1f0a91686ddcddd"
+              },
+              {
+                "k": "commits",
+                "v": {
+                  "t": 1,
+                  "a": [
+                    {
+                      "t": 2,
+                      "d": [
+                        {
+                          "k": "author",
+                          "v": {
+                            "t": 2,
+                            "d": [
+                              {
+                                "k": "email",
+                                "v": "ganesh.londhe@matter.in"
+                              },
+                              {
+                                "k": "name",
+                                "v": "Ganesh Londhe"
+                              },
+                              {
+                                "k": "username",
+                                "v": "GaneshlondheMatter"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "k": "committer",
+                          "v": {
+                            "t": 2,
+                            "d": [
+                              {
+                                "k": "email",
+                                "v": "ganesh.londhe@matter.in"
+                              },
+                              {
+                                "k": "name",
+                                "v": "Ganesh Londhe"
+                              },
+                              {
+                                "k": "username",
+                                "v": "GaneshlondheMatter"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "k": "distinct",
+                          "v": true
+                        },
+                        {
+                          "k": "id",
+                          "v": "0a1299c1453a3f3dd58dae3a236d274398c9fcca"
+                        },
+                        {
+                          "k": "message",
+                          "v": "Running scripts using CMD"
+                        },
+                        {
+                          "k": "timestamp",
+                          "v": "2025-12-08T19:48:11+05:30"
+                        },
+                        {
+                          "k": "tree_id",
+                          "v": "67930e1624b20e4f2515af9cbbc46cad619a5069"
+                        },
+                        {
+                          "k": "url",
+                          "v": "https://github.com/GaneshlondheMatter/MatterVerse-Automation/commit/0a1299c1453a3f3dd58dae3a236d274398c9fcca"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "compare",
+                "v": "https://github.com/GaneshlondheMatter/MatterVerse-Automation/compare/ddd0dfdd9687...0a1299c1453a"
+              },
+              {
+                "k": "created",
+                "v": false
+              },
+              {
+                "k": "deleted",
+                "v": false
+              },
+              {
+                "k": "forced",
+                "v": false
+              },
+              {
+                "k": "head_commit",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "author",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "email",
+                            "v": "ganesh.londhe@matter.in"
+                          },
+                          {
+                            "k": "name",
+                            "v": "Ganesh Londhe"
+                          },
+                          {
+                            "k": "username",
+                            "v": "GaneshlondheMatter"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "committer",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "email",
+                            "v": "ganesh.londhe@matter.in"
+                          },
+                          {
+                            "k": "name",
+                            "v": "Ganesh Londhe"
+                          },
+                          {
+                            "k": "username",
+                            "v": "GaneshlondheMatter"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "distinct",
+                      "v": true
+                    },
+                    {
+                      "k": "id",
+                      "v": "0a1299c1453a3f3dd58dae3a236d274398c9fcca"
+                    },
+                    {
+                      "k": "message",
+                      "v": "Running scripts using CMD"
+                    },
+                    {
+                      "k": "timestamp",
+                      "v": "2025-12-08T19:48:11+05:30"
+                    },
+                    {
+                      "k": "tree_id",
+                      "v": "67930e1624b20e4f2515af9cbbc46cad619a5069"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://github.com/GaneshlondheMatter/MatterVerse-Automation/commit/0a1299c1453a3f3dd58dae3a236d274398c9fcca"
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "pusher",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "email",
+                      "v": "ganesh.londhe@matter.in"
+                    },
+                    {
+                      "k": "name",
+                      "v": "GaneshlondheMatter"
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "ref",
+                "v": "refs/heads/main"
+              },
+              {
+                "k": "repository",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "allow_forking",
+                      "v": true
+                    },
+                    {
+                      "k": "archive_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/{archive_format}{/ref}"
+                    },
+                    {
+                      "k": "archived",
+                      "v": false
+                    },
+                    {
+                      "k": "assignees_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/assignees{/user}"
+                    },
+                    {
+                      "k": "blobs_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/git/blobs{/sha}"
+                    },
+                    {
+                      "k": "branches_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/branches{/branch}"
+                    },
+                    {
+                      "k": "clone_url",
+                      "v": "https://github.com/GaneshlondheMatter/MatterVerse-Automation.git"
+                    },
+                    {
+                      "k": "collaborators_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/collaborators{/collaborator}"
+                    },
+                    {
+                      "k": "comments_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/comments{/number}"
+                    },
+                    {
+                      "k": "commits_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/commits{/sha}"
+                    },
+                    {
+                      "k": "compare_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/compare/{base}...{head}"
+                    },
+                    {
+                      "k": "contents_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/contents/{+path}"
+                    },
+                    {
+                      "k": "contributors_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/contributors"
+                    },
+                    {
+                      "k": "created_at",
+                      "v": 1764733063.0
+                    },
+                    {
+                      "k": "default_branch",
+                      "v": "main"
+                    },
+                    {
+                      "k": "deployments_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/deployments"
+                    },
+                    {
+                      "k": "description",
+                      "v": null
+                    },
+                    {
+                      "k": "disabled",
+                      "v": false
+                    },
+                    {
+                      "k": "downloads_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/downloads"
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/events"
+                    },
+                    {
+                      "k": "fork",
+                      "v": false
+                    },
+                    {
+                      "k": "forks",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "forks_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "forks_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/forks"
+                    },
+                    {
+                      "k": "full_name",
+                      "v": "GaneshlondheMatter/MatterVerse-Automation"
+                    },
+                    {
+                      "k": "git_commits_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/git/commits{/sha}"
+                    },
+                    {
+                      "k": "git_refs_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/git/refs{/sha}"
+                    },
+                    {
+                      "k": "git_tags_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/git/tags{/sha}"
+                    },
+                    {
+                      "k": "git_url",
+                      "v": "git://github.com/GaneshlondheMatter/MatterVerse-Automation.git"
+                    },
+                    {
+                      "k": "has_discussions",
+                      "v": false
+                    },
+                    {
+                      "k": "has_downloads",
+                      "v": true
+                    },
+                    {
+                      "k": "has_issues",
+                      "v": true
+                    },
+                    {
+                      "k": "has_pages",
+                      "v": false
+                    },
+                    {
+                      "k": "has_projects",
+                      "v": true
+                    },
+                    {
+                      "k": "has_wiki",
+                      "v": true
+                    },
+                    {
+                      "k": "homepage",
+                      "v": null
+                    },
+                    {
+                      "k": "hooks_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/hooks"
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://github.com/GaneshlondheMatter/MatterVerse-Automation"
+                    },
+                    {
+                      "k": "id",
+                      "v": 1108883759.0
+                    },
+                    {
+                      "k": "is_template",
+                      "v": false
+                    },
+                    {
+                      "k": "issue_comment_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/issues/comments{/number}"
+                    },
+                    {
+                      "k": "issue_events_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/issues/events{/number}"
+                    },
+                    {
+                      "k": "issues_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/issues{/number}"
+                    },
+                    {
+                      "k": "keys_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/keys{/key_id}"
+                    },
+                    {
+                      "k": "labels_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/labels{/name}"
+                    },
+                    {
+                      "k": "language",
+                      "v": "JavaScript"
+                    },
+                    {
+                      "k": "languages_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/languages"
+                    },
+                    {
+                      "k": "license",
+                      "v": null
+                    },
+                    {
+                      "k": "master_branch",
+                      "v": "main"
+                    },
+                    {
+                      "k": "merges_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/merges"
+                    },
+                    {
+                      "k": "milestones_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/milestones{/number}"
+                    },
+                    {
+                      "k": "mirror_url",
+                      "v": null
+                    },
+                    {
+                      "k": "name",
+                      "v": "MatterVerse-Automation"
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "R_kgDOQhg5Lw"
+                    },
+                    {
+                      "k": "notifications_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/notifications{?since,all,participating}"
+                    },
+                    {
+                      "k": "open_issues",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "open_issues_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "owner",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "avatar_url",
+                            "v": "https://avatars.githubusercontent.com/u/241096610?v=4"
+                          },
+                          {
+                            "k": "email",
+                            "v": "ganesh.londhe@matter.in"
+                          },
+                          {
+                            "k": "events_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/events{/privacy}"
+                          },
+                          {
+                            "k": "followers_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/followers"
+                          },
+                          {
+                            "k": "following_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/following{/other_user}"
+                          },
+                          {
+                            "k": "gists_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/gists{/gist_id}"
+                          },
+                          {
+                            "k": "gravatar_id",
+                            "v": ""
+                          },
+                          {
+                            "k": "html_url",
+                            "v": "https://github.com/GaneshlondheMatter"
+                          },
+                          {
+                            "k": "id",
+                            "v": 241096610.0
+                          },
+                          {
+                            "k": "login",
+                            "v": "GaneshlondheMatter"
+                          },
+                          {
+                            "k": "name",
+                            "v": "GaneshlondheMatter"
+                          },
+                          {
+                            "k": "node_id",
+                            "v": "U_kgDODl7Xog"
+                          },
+                          {
+                            "k": "organizations_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/orgs"
+                          },
+                          {
+                            "k": "received_events_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/received_events"
+                          },
+                          {
+                            "k": "repos_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/repos"
+                          },
+                          {
+                            "k": "site_admin",
+                            "v": false
+                          },
+                          {
+                            "k": "starred_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/starred{/owner}{/repo}"
+                          },
+                          {
+                            "k": "subscriptions_url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter/subscriptions"
+                          },
+                          {
+                            "k": "type",
+                            "v": "User"
+                          },
+                          {
+                            "k": "url",
+                            "v": "https://api.github.com/users/GaneshlondheMatter"
+                          },
+                          {
+                            "k": "user_view_type",
+                            "v": "public"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "private",
+                      "v": false
+                    },
+                    {
+                      "k": "pulls_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/pulls{/number}"
+                    },
+                    {
+                      "k": "pushed_at",
+                      "v": 1765203516.0
+                    },
+                    {
+                      "k": "releases_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/releases{/id}"
+                    },
+                    {
+                      "k": "size",
+                      "v": 232333.0
+                    },
+                    {
+                      "k": "ssh_url",
+                      "v": "git@github.com:GaneshlondheMatter/MatterVerse-Automation.git"
+                    },
+                    {
+                      "k": "stargazers",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "stargazers_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "stargazers_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/stargazers"
+                    },
+                    {
+                      "k": "statuses_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/statuses/{sha}"
+                    },
+                    {
+                      "k": "subscribers_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/subscribers"
+                    },
+                    {
+                      "k": "subscription_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/subscription"
+                    },
+                    {
+                      "k": "svn_url",
+                      "v": "https://github.com/GaneshlondheMatter/MatterVerse-Automation"
+                    },
+                    {
+                      "k": "tags_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/tags"
+                    },
+                    {
+                      "k": "teams_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/teams"
+                    },
+                    {
+                      "k": "topics",
+                      "v": {
+                        "t": 1
+                      }
+                    },
+                    {
+                      "k": "trees_url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation/git/trees{/sha}"
+                    },
+                    {
+                      "k": "updated_at",
+                      "v": "2025-12-08T13:48:23Z"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://api.github.com/repos/GaneshlondheMatter/MatterVerse-Automation"
+                    },
+                    {
+                      "k": "visibility",
+                      "v": "public"
+                    },
+                    {
+                      "k": "watchers",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "watchers_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "web_commit_signoff_required",
+                      "v": false
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "sender",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "avatar_url",
+                      "v": "https://avatars.githubusercontent.com/u/241096610?v=4"
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/events{/privacy}"
+                    },
+                    {
+                      "k": "followers_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/followers"
+                    },
+                    {
+                      "k": "following_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/following{/other_user}"
+                    },
+                    {
+                      "k": "gists_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/gists{/gist_id}"
+                    },
+                    {
+                      "k": "gravatar_id",
+                      "v": ""
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://github.com/GaneshlondheMatter"
+                    },
+                    {
+                      "k": "id",
+                      "v": 241096610.0
+                    },
+                    {
+                      "k": "login",
+                      "v": "GaneshlondheMatter"
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "U_kgDODl7Xog"
+                    },
+                    {
+                      "k": "organizations_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/orgs"
+                    },
+                    {
+                      "k": "received_events_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/received_events"
+                    },
+                    {
+                      "k": "repos_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/repos"
+                    },
+                    {
+                      "k": "site_admin",
+                      "v": false
+                    },
+                    {
+                      "k": "starred_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/starred{/owner}{/repo}"
+                    },
+                    {
+                      "k": "subscriptions_url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter/subscriptions"
+                    },
+                    {
+                      "k": "type",
+                      "v": "User"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://api.github.com/users/GaneshlondheMatter"
+                    },
+                    {
+                      "k": "user_view_type",
+                      "v": "public"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "k": "workflow_ref",
+          "v": "GaneshlondheMatter/MatterVerse-Automation/.github/workflows/android-tests.yml@refs/heads/main"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "0a1299c1453a3f3dd58dae3a236d274398c9fcca"
+        },
+        {
+          "k": "repository_id",
+          "v": "1108883759"
+        },
+        {
+          "k": "triggering_actor",
+          "v": "GaneshlondheMatter"
+        }
+      ]
+    },
+    "inputs": {
+      "t": 2
+    },
+    "job": {
+      "t": 2,
+      "d": [
+        {
+          "k": "check_run_id",
+          "v": 57442571404.0
+        }
+      ]
+    },
+    "matrix": null,
+    "needs": {
+      "t": 2
+    },
+    "strategy": {
+      "t": 2,
+      "d": [
+        {
+          "k": "fail-fast",
+          "v": true
+        },
+        {
+          "k": "job-index",
+          "v": 0.0
+        },
+        {
+          "k": "job-total",
+          "v": 1.0
+        },
+        {
+          "k": "max-parallel",
+          "v": 1.0
+        }
+      ]
+    },
+    "vars": {
+      "t": 2
+    }
+  },
+  "billingOwnerId": "U_kgDODl7Xog"
+}
+[2025-12-08 14:36:45Z INFO JobRunner] Job ID 31b6caf4-9eac-5b3f-b969-5bac6342314b
+[2025-12-08 14:36:45Z INFO ConfigurationStore] currentAssemblyLocation: C:\MV-Automation\actions-runner\bin\Runner.Worker.dll
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO ConfigurationStore] binPath: C:\MV-Automation\actions-runner\bin
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO ConfigurationStore] RootFolder: C:\MV-Automation\actions-runner
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known config file 'Runner': 'C:\MV-Automation\actions-runner\.runner'
+[2025-12-08 14:36:45Z INFO ConfigurationStore] ConfigFilePath: C:\MV-Automation\actions-runner\.runner
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known config file 'MigratedRunner': 'C:\MV-Automation\actions-runner\.runner_migrated'
+[2025-12-08 14:36:45Z INFO ConfigurationStore] MigratedConfigFilePath: C:\MV-Automation\actions-runner\.runner_migrated
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known config file 'Credentials': 'C:\MV-Automation\actions-runner\.credentials'
+[2025-12-08 14:36:45Z INFO ConfigurationStore] CredFilePath: C:\MV-Automation\actions-runner\.credentials
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known config file 'MigratedCredentials': 'C:\MV-Automation\actions-runner\.credentials_migrated'
+[2025-12-08 14:36:45Z INFO ConfigurationStore] MigratedCredFilePath: C:\MV-Automation\actions-runner\.credentials_migrated
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known config file 'Service': 'C:\MV-Automation\actions-runner\.service'
+[2025-12-08 14:36:45Z INFO ConfigurationStore] ServiceConfigFilePath: C:\MV-Automation\actions-runner\.service
+[2025-12-08 14:36:45Z INFO ConfigurationStore] Read setting file: 421 chars
+[2025-12-08 14:36:45Z INFO JobRunner] Initializing launch client
+[2025-12-08 14:36:45Z INFO JobServerQueue] Initializing results client
+[2025-12-08 14:36:45Z INFO ResultServer] Creating websocket client ...wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock
+[2025-12-08 14:36:45Z INFO ResultServer] Attempting to start websocket client with delay 00:00:00.
+[2025-12-08 14:36:45Z INFO JobServerQueue] Start process web console line queue.
+[2025-12-08 14:36:45Z INFO JobServerQueue] Start process file upload queue.
+[2025-12-08 14:36:45Z INFO JobServerQueue] Start results file upload queue.
+[2025-12-08 14:36:45Z INFO JobServerQueue] Starting results-based upload queue...
+[2025-12-08 14:36:45Z INFO JobServerQueue] Start process timeline update queue.
+[2025-12-08 14:36:45Z INFO ExecutionContext] Initializing Job context
+[2025-12-08 14:36:45Z INFO ExecutionContext] Initialize GitHub context
+[2025-12-08 14:36:45Z INFO ExecutionContext] Initialize Env context
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Diag': 'C:\MV-Automation\actions-runner\_diag'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Diag': 'C:\MV-Automation\actions-runner\_diag'
+[2025-12-08 14:36:45Z INFO JobRunner] Starting the job execution context.
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO JobRunner] Validating directory permissions for: 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Tools': 'C:\MV-Automation\actions-runner\_work\_tool'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Temp': 'C:\MV-Automation\actions-runner\_work\_temp'
+[2025-12-08 14:36:45Z INFO JobRunner] Getting job extension.
+[2025-12-08 14:36:45Z INFO JobRunner] Initialize job. Getting all job steps.
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Diag': 'C:\MV-Automation\actions-runner\_diag'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Diag': 'C:\MV-Automation\actions-runner\_diag'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known config file 'Credentials': 'C:\MV-Automation\actions-runner\.credentials'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known config file 'SetupInfo': 'C:\MV-Automation\actions-runner\.setup_info'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO PipelineDirectoryManager] Loading tracking config if exists: C:\MV-Automation\actions-runner\_work\_PipelineMapping\GaneshlondheMatter/MatterVerse-Automation\PipelineFolder.json
+[2025-12-08 14:36:45Z INFO PipelineDirectoryManager] Updating job run properties.
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO JobExtension] Downloading actions
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:45Z INFO HostContext] Well known directory 'Actions': 'C:\MV-Automation\actions-runner\_work\_actions'
+[2025-12-08 14:36:45Z INFO Worker] Listening for cancel message from the channel.
+[2025-12-08 14:36:45Z INFO Worker] Waiting for the job to complete or for a cancel message from the channel.
+[2025-12-08 14:36:46Z INFO ResultServer] Successfully started websocket client.
+[2025-12-08 14:36:46Z INFO JobServerQueue] Try to append 1 batches web console lines for record '31b6caf4-9eac-5b3f-b969-5bac6342314b', success rate: 1/1.
+[2025-12-08 14:36:46Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:46Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:46Z INFO JobServerQueue] Job timeline record has been updated for the first time.
+[2025-12-08 14:36:46Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:46Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:46Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:46Z INFO HostContext] Well known directory 'Actions': 'C:\MV-Automation\actions-runner\_work\_actions'
+[2025-12-08 14:36:46Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:46Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:46Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:46Z INFO HostContext] Well known directory 'Actions': 'C:\MV-Automation\actions-runner\_work\_actions'
+[2025-12-08 14:36:46Z INFO ActionManager] Save archive 'https://api.github.com/repos/actions/checkout/zipball/f43a0e5ff2bd294095638e18286ca9a3d1956744' into C:\MV-Automation\actions-runner\_work\_actions\_temp_4bc4bfef-c152-42da-b3b4-9174a7845c4a\2384bacd-e51f-4888-bd8a-ec7d65543797.zip.
+[2025-12-08 14:36:46Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:47Z INFO ActionManager] Request URL: https://api.github.com/repos/actions/checkout/zipball/f43a0e5ff2bd294095638e18286ca9a3d1956744 X-GitHub-Request-Id: E4C8:0A03:2558C:152A19:6936E281 Http Status: OK
+[2025-12-08 14:36:47Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:47Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:48Z INFO ActionManager] Finished getting action repository.
+[2025-12-08 14:36:48Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:48Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:48Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:48Z INFO HostContext] Well known directory 'Actions': 'C:\MV-Automation\actions-runner\_work\_actions'
+[2025-12-08 14:36:48Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:48Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:48Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:48Z INFO HostContext] Well known directory 'Actions': 'C:\MV-Automation\actions-runner\_work\_actions'
+[2025-12-08 14:36:48Z INFO ActionManager] Save archive 'https://api.github.com/repos/actions/setup-node/zipball/3235b876344d2a9aa001b8d1453c930bba69e610' into C:\MV-Automation\actions-runner\_work\_actions\_temp_048e5874-aaf3-4e1e-b166-3c08af291f7e\58e9e6dd-252e-4018-882d-c07a7c55e2bc.zip.
+[2025-12-08 14:36:48Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:49Z INFO ActionManager] Request URL: https://api.github.com/repos/actions/setup-node/zipball/3235b876344d2a9aa001b8d1453c930bba69e610 X-GitHub-Request-Id: E4CA:0A07:221A3:15B892:6936E282 Http Status: OK
+[2025-12-08 14:36:49Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:50Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:51Z INFO ActionManager] Finished getting action repository.
+[2025-12-08 14:36:51Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:51Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:51Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:51Z INFO HostContext] Well known directory 'Actions': 'C:\MV-Automation\actions-runner\_work\_actions'
+[2025-12-08 14:36:51Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:51Z INFO HostContext] Well known directory 'Bin': 'C:\MV-Automation\actions-runner\bin'
+[2025-12-08 14:36:51Z INFO HostContext] Well known directory 'Root': 'C:\MV-Automation\actions-runner'
+[2025-12-08 14:36:51Z INFO HostContext] Well known directory 'Work': 'C:\MV-Automation\actions-runner\_work'
+[2025-12-08 14:36:51Z INFO HostContext] Well known directory 'Actions': 'C:\MV-Automation\actions-runner\_work\_actions'
+[2025-12-08 14:36:51Z INFO ActionManager] Save archive 'https://api.github.com/repos/actions/upload-artifact/zipball/ea165f8d65b6e75b540449e92b4886f43607fa02' into C:\MV-Automation\actions-runner\_work\_actions\_temp_ffdeeb1e-6af6-4720-842b-b948fd4a0636\6f37cb74-7c48-4691-8320-e72f0bdf4be8.zip.
+[2025-12-08 14:36:51Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:52Z INFO ActionManager] Request URL: https://api.github.com/repos/actions/upload-artifact/zipball/ea165f8d65b6e75b540449e92b4886f43607fa02 X-GitHub-Request-Id: E4CC:09FF:1F695:107ED6:6936E286 Http Status: OK
+[2025-12-08 14:36:53Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:36:53Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'b84f1e9a-0860-4322-858c-8decaa1ba51a', success rate: 1/1.
+[2025-12-08 14:37:47Z INFO JobServerQueue] Stop aggressive process web console line queue.
+[2025-12-08 14:42:44Z INFO ProcessChannel] Receiving message of length 0, with hash 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
+[2025-12-08 14:42:44Z INFO Worker] Cancellation/Shutdown message received.

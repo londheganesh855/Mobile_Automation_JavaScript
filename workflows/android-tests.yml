@@ -1,0 +1,113 @@
+name: Android Appium Tests
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  android-tests:
+    runs-on: ubuntu-latest
+
+    services:
+      emulator:
+        image: budtmo/docker-android:emulator_11.0
+        ports:
+          - 6080:6080
+          - 5554:5554
+          - 5555:5555
+        options: --privileged
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+        with:
+          lfs: true
+
+      - name: Verify APK Exists
+        run: ls -lh apps/
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: |
+          npm install
+          npm install --save-dev appium wait-on allure-commandline @wdio/allure-reporter
+
+      - name: Wait for Emulator to Boot
+        run: |
+          echo "Waiting for Android emulator..."
+          sleep 60
+          EMULATOR_ID=$(docker ps -q --filter "ancestor=budtmo/docker-android:emulator_11.0")
+          echo "Detected emulator: $EMULATOR_ID"
+          docker exec "$EMULATOR_ID" adb wait-for-device
+          docker exec "$EMULATOR_ID" adb devices
+
+      - name: Copy APK into Emulator Container
+        run: |
+          EMULATOR_ID=$(docker ps -q --filter "ancestor=budtmo/docker-android:emulator_11.0")
+          docker cp apps/QA_2026_03_27_MatterVerse_V_1_101_Internal_Testing.apk "$EMULATOR_ID":/tmp/QA_2026_03_27_MatterVerse_V_1_101_Internal_Testing.apk
+
+      - name: Install APK inside Emulator
+        run: |
+          EMULATOR_ID=$(docker ps -q --filter "ancestor=budtmo/docker-android:emulator_11.0")
+          docker exec "$EMULATOR_ID" adb install -r /tmp/QA_2026_03_27_MatterVerse_V_1_101_Internal_Testing.apk
+
+      - name: Fix Appium Permissions
+        run: chmod +x ./node_modules/.bin/appium
+
+      - name: Start Appium Server
+        run: |
+          chmod +x ./node_modules/.bin/appium
+          nohup ./node_modules/.bin/appium --port 4723 --base-path / > appium.log 2>&1 &
+          echo "Waiting for Appium to be ready..."
+          npx wait-on http://localhost:4723/status
+
+      - name: Fix WDIO permissions
+        run: chmod +x ./node_modules/.bin/wdio
+
+      - name: Prepare Screenshots Folder
+        run: mkdir -p ./Screenshots
+
+      - name: Run WDIO Android Tests
+        run: ./node_modules/.bin/wdio run wdio.conf.js || true
+
+      - name: Verify Screenshots
+        run: ls -lh ./Screenshots || echo "No screenshots found"
+
+      # ✅ Generate Allure Report
+      - name: Generate Allure Report from WDIO Results
+        run: |
+          if [ -d "allure-results" ]; then
+            npx allure generate allure-results --clean -o allure-report
+            echo "Allure report generated from WDIO results."
+          else
+            echo "No allure-results found, skipping report generation."
+          fi
+
+      # ✅ Upload artifacts
+      - name: Upload Test Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-artifacts
+          path: |
+            ./Screenshots/**/*.png
+            ./allure-report
+          if-no-files-found: ignore
+
+      # 🚀 FINAL FIX: Deploy Allure Report properly
+      - name: Deploy Allure Report to GitHub Pages
+        if: always()
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./allure-report
+          publish_branch: gh-pages
+          force_orphan: true
